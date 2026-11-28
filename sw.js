@@ -1,4 +1,4 @@
-const CACHE_NAME = 'orlando-2026-v18';
+const CACHE_NAME = 'orlando-2026-v19';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -12,7 +12,9 @@ const ASSETS_TO_CACHE = [
   './maps/hollywood_studios_flow.jpg',
   './maps/epcot_park_flow.jpg',
   './maps/seaworld_park_map_2026.jpg',
-  './maps/busch_gardens_park_map.jpg'
+  './maps/busch_gardens_park_map.jpg',
+  './maps/disney_springs_flow.jpg',
+  './maps/disney_springs_map.pdf'
 ];
 
 // Instalação do Service Worker e gravação do Cache

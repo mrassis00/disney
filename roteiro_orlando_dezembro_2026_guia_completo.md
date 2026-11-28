@@ -328,7 +328,7 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 * **Status Operacional 2026 (Aberto vs Fechado vs Novidades):**
   * 🟢 **DreamWorks Land (NOVA):** 100% aberta com encontro ao vivo com a **Gabby (A Casa Mágica da Gabby)**, montanha-russa suave *Trolls Trollercoaster* e parquinho do *Po's Kung Fu Panda Village*.
   * 🟢 **Minion Land:** *Despicable Me Minion Mayhem* + esteira interativa *Villain-Con Minion Blast*.
-  * 🟢 **Transformers: The Ride 3D:** Aberto colado aos Minions! (Altura mínima: 102 cm — **Miguel e Isabela 115 cm vão juntos com os pais!**).
+  * 🟢 **Transformers: The Ride 3D:** Aberto colado aos Minions! (Altura mínima: 102 cm — **Miguel e Isabela 1,19 m vão juntos com os pais!**).
   * 🟢 **E.T. Adventure:** O lendário clássico do cinema voando de bicicleta nas estrelas sobre a cidade, com aroma de pinheiros.
   * 🟢 **Hogwarts Express:** Operação contínua entre as estações *King's Cross* (Universal Studios) e *Hogsmeade* (Islands of Adventure).
   * 🟢 **The Amazing Adventures of Spider-Man:** Simulador 3D espetacular no Islands (102 cm — família toda junto com o Homem-Aranha!).
@@ -444,7 +444,7 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 * **Horário de Funcionamento:** Das **08h00 às 18h30 / 19h00** (aproveitando o parque de ponta a ponta até a iluminação noturna!).
 * **Status Operacional 2026 (Aberto vs Fechado vs Novidades):**
   * 🟢 **Kilimanjaro Safaris:** Operação matinal perfeita. Animais soltos e extremamente ativos entre 08h00 e 09h30.
-  * 🟢 **Pandora – World of Avatar:** *Na'vi River Journey* (suave para todos) e *Avatar Flight of Passage* (altura mínima de 112 cm — **Isabela tem 115 cm e pode voar no banshee com o papai!**).
+  * 🟢 **Pandora – World of Avatar:** *Na'vi River Journey* (suave para todos) e *Avatar Flight of Passage* (altura mínima de 112 cm — **Isabela tem 1,19 m e pode voar no banshee com o papai!**).
   * 🟢 **Festival of the Lion King:** Espetáculo musical tipo Broadway 100% ativo em teatro fechado e climatizado.
   * 🟢 **Finding Nemo: The Big Blue... and Beyond!:** Musical espetacular de 25 minutos com marionetes gigantes e ar-condicionado.
   * 🟢 **Expedition Everest:** Montanha-russa do Yeti nos Himalaias (Marcelo faz via Single Rider em 10 min, ou leva Isabela/Miguel — altura 112 cm).
@@ -491,7 +491,7 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 * **Horário de Funcionamento:** Das **09h00 às 21h30** (encerrando com o show de fogos Luminous às 21h00/21h15).
 * **Status Operacional 2026 (Aberto vs Fechado vs Novidades):**
   * 🟢 **The Seas with Nemo & Friends:** O 2º maior aquário de água salgada dos EUA (5,7 milhões de galões com tubarões, raias, tartarugas marinhas e peixes-boi) + bate-papo interativo ao vivo *Turtle Talk with Crush*.
-  * 🟢 **Guardians of the Galaxy: Cosmic Rewind:** A melhor e mais divertida montanha-russa do planeta (lançamento reverso, giros de 360 graus na escuridão e Holiday Remix natalino). *Exige apenas 107 cm — Isabela tem 115 cm e pode ir com o papai!*
+  * 🟢 **Guardians of the Galaxy: Cosmic Rewind:** A melhor e mais divertida montanha-russa do planeta (lançamento reverso, giros de 360 graus na escuridão e Holiday Remix natalino). *Exige apenas 107 cm — Isabela tem 1,19 m e pode ir com o papai!*
   * 🟢 **Spaceship Earth:** O clássico passeio dentro da grande esfera prateada mostrando a história da comunicação humana com tela interativa para criar o próprio futuro!
   * 🟢 **Soarin' Around the World:** Voo de asa-delta em tela IMAX gigante com vento no rosto e aroma de flores e laranjas sobrevoando o mundo.
   * 🟢 **Club Cool (Coca-Cola):** Degustação **100% gratuita** de refrigerantes exóticos de 8 países do mundo (diversão garantida para as crianças!).
@@ -708,31 +708,82 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 
 ---
 
-## 5. Roteiro Completo Dia a Dia — PLANO D+ OFICIAL (Ritmo Perfeito & Menores Filas)
+## 5. Roteiro Completo Dia a Dia — PLANO D+ OFICIAL (Atualizado Nov/2026)
 
-* **12/12 (Sáb) — 🏖️ Chegada, SUV & Hotel:** Pouso em **Tampa (TPA)** às 20h30, retirar SUV na Avis e deslocamento até o **Homewood Suites by Hilton I-Drive Convention Center** (8745 International Dr • estacionamento 100% grátis). **O carrinho BOB Duplo (Lin Rentals #6638) é entregue hoje entre 10h e 20h no Bell Stand/recepção** e já estará esperando vocês.
-* **13/12 (Dom) — 🎂 Aniversário do Papai Marcelo + Entrega do Carrinho:** Carrinho duplo já está no hotel (entregue em 12/12). **Dia de sobrevivência e gasto baixo:** café buffet do hotel, piscina e uma compra-base no Publix/Walmart (água, frutas, lanches de parque, protetor solar, capas de chuva de US$ 1,98). **07h00: Lightning Lane do 1º dia Disney (16/12).** Às 19h: Jantar festivo no **Hard Rock Cafe Orlando** (Universal CityWalk — estacionamento grátis após 18h).
-* **14/12 (Seg) — 🎡 PARQUE 1: Universal Studios + Islands of Adventure (2 em 1) — ⚖️ PLANO DE CORTE: dia mais pesado da viagem; definir de antemão o que sai se as crianças cansarem (Universal Studios é o primeiro a sair após o almoço).** **Lotação 🟢 4/10 (Super vazio!)**: **A Casa Mágica da Gabby** na DreamWorks Land, Minions, **Dinossauros do Jurassic Park** e trem Hogwarts Express entre os parques!
-* **15/12 (Ter) — 🎄 DESCANSO 1 & NATAL GRATUITO: Lake Eola + Frontyard Holiday Festival (Dr. Phillips Center):** Manhã livre para dormir até mais tarde e piscina do hotel. À tarde (15h30): Passeio no **Lake Eola Park** com **pedalinho de cisne** e parquinho para as crianças. Ao entardecer (17h30–20h30): **Frontyard Holiday Festival** no Dr. Phillips Center (445 S Magnolia Ave) — **entrada GRATUITA** com neve artificial todas as noites, filmes de Natal no telão, música ao vivo, fogueiras e comidas natalinas!
-* **16/12 (Qua) — 🎡 PARQUE 2: Disney's Magic Kingdom (Dia Regular):** **INÍCIO DA JANELA DISNEY 7 DIAS (🟢 6/10)!** Princesas (*Fairytale Hall*), pilotar carros no *Speedway*, montanha-russa dos Sete Anões, doces na Main Street e o lendário show de fogos **Happily Ever After às 20h00** no Castelo!
-* **17/12 (Qui) — 🎡 PARQUE 3: Universal's Epic Universe (2º Uso e Fim da Janela Universal):** **VANTAGEM MÁXIMA DA SEMANA 1 (🟢 5/10)!** **Super Nintendo World (Mario Kart e Donkey Kong)**, Isle of Berk (Como Treinar o Seu Dragão com batalha de canhões d'água e show de teatro) e fontes iluminadas à noite.
-* **18/12 (Sex) — 🛍️ DESCANSO 2: Compras Sem Tumulto em Winter Garden Village + Plant Street Market:** Fuga das outlets lotadas! Manhã/tarde em **Winter Garden Village** (polo ao ar livre dos moradores com Ross, Marshalls, Nike, Target e Best Buy super organizados). Almoço no charmoso **Plant Street Market** (café, comidinhas e **Crooked Can Brewing Co.** IPA para o papai Marcelo, com parquinho para as crianças) + parada opcional no Disney Character Warehouse.
-* **19/12 (Sáb) — 🎡 PARQUE 4: Disney's Animal Kingdom (Dia Calmo aos Sábados):** **🟢 6/10 — O parque mais tranquilo da Disney aos sábados!** Safári na savana africana, **Bluey & Bingo**, escavação de fósseis de T-Rex no *The Boneyard*, Avatar com Isabela e costelinha no *Flame Tree BBQ*. **Saída relaxada às 15h30** para aproveitar a piscina do hotel!
-* **20/12 (Dom) — 🏖️ DESCANSO 3: DOMINGO DE OURO (Fuga dos Parques):** **Fuga total da superlotação dominical!** **O maior museu de carros e Monster Trucks dos EUA** para Miguel e Marcelo ([dezerlandpark.com](https://dezerlandpark.com/)) + **Ulta Beauty / Sephora** para a mamãe Thalita.
-* **21/12 (Seg) — 🎡 PARQUE 5: Disney's EPCOT:** *(Invertido estrategicamente para fugir do fechamento antecipado do Jollywood Nights no HS!)* **Aquário gigante do Nemo (The Seas com tartarugas/tubarões)**, almoço de massas no *Via Napoli* (Itália), *Ratatouille* em Paris, montanha-russa *Guardians of the Galaxy: Cosmic Rewind*, comidinhas natalinas pelo World Showcase e o emocionante show de fogos noturno **Luminous (~21h00)**.
-* **22/12 (Ter) — 🎡 PARQUE 6: Disney's Hollywood Studios (Fim da Janela de 7 Dias — Sem Festa Privada!):** **Toy Story Land completa**, *Star Wars: Rise of the Resistance*, musical de Frozen com neve, BBQ Brisket no Woody's e o grandioso show noturno **Fantasmic!** (parque em horário normal completo!). *(Encerra a janela de 7 dias da Disney com economia de US$ 361!)*
-* **23/12 (Qua) — 🚡 DESCANSO 4: Winter Park (Barco nos Canais) + Tour Gratuito Disney Skyliner (Relâmpago McQueen) & BoardWalk:** Manhã tranquila com o **Scenic Boat Tour** pelos canais de Winter Park e caminhada na Park Ave. À tarde: estacionar grátis no Disney Springs ou BoardWalk e pegar o teleférico gratuito **Disney Skyliner** até o **Art of Animation Resort** para o Miguel tirar fotos com as estátuas em tamanho real de **Carros (Relâmpago McQueen e Mate)**! Fim de tarde com pizza/sorvete no charmoso **Disney’s BoardWalk**.
-* **24/12 (Qui) — 🏖️ DESCANSO 5: Véspera de Natal: Spa & Ceia na Suíte:** Manhã de piscina aquecida no hotel. Ceia caseira de Natal em família com troca de presentes sob a árvore. **Sugestão: passeio curto de luzes à noite (ICON Park ou Disney Springs, ambos sem ingresso) — conferir horário de funcionamento do dia.**
-* **25/12 (Sex) — 🏖️ DESCANSO 6: Dia de Natal Mágico em Celebration & Passeio em Família:** Fuja do caos dos parques! Manhã tranquila de Natal, almoço especial e tarde/noite em **Celebration** com neve artificial de sabão (*Now Snowing*), carruagens e iluminação natalina.
-* **26/12 (Sáb) — 🏖️ DESCANSO 7: Saldões de Fim de Ano (Boxing Day):** Compras sem pressa com descontos agressivos pós-Natal e tarde relaxante na piscina.
-* **27/12 (Dom) — 🐬 PARQUE 7: SeaWorld Orlando (1º Uso Combo):** Shows de golfinhos e orcas sentados em estádios (zero filas!), almoço no *Sharks Underwater Grill*, **tocar arraias na mão**, pinguins e espetáculos natalinos (**Miracles** e **Holiday Reflections**).
-* **28/12 (Seg) — 🏁 DESCANSO 8 (Flexível): Bate-Volta Daytona Beach & Speedway da NASCAR OU Piscina:** Opção A (1h10 de carro): Tour oficial na pista inclinada do **Daytona International Speedway** (para o Miguel e Marcelo!) + almoço à beira-mar no píer de **Daytona Beach**. Opção B: Dia 100% relax na piscina aquecida do hotel e Tour gratuito das Casas de Gingerbread nos Resorts Deluxe Disney.
-* **29/12 (Ter) — 🦒 PARQUE 8: Busch Gardens Tampa (2º Uso Combo):** ⚠️ **Dia longo: ~1h30 de carro por trecho, semana de pico. Sair cedo (~8h) e voltar antes do cansaço da Isabela; avaliar usar esse 2º ingresso em outro dia (janela de 14 dias após o 1º uso).** Bate-volta a Tampa! Trenzinho pela savana africana (girafas, zebras, rinocerontes), Vila Sésamo para a Isa e o Miguel, Cangurus, Teleférico e Montanhas-Russas.
-* **30/12 (Qua) — 🏖️ DESCANSO 9: Despedida em Disney Springs:** Almoço cercado de dinossauros animatrônicos no **T-REX Cafe**, **The Polite Pig (Brisket/IPA)**, compras de laços, LEGO e malas prontas (23 kg).
-* **31/12 (Qui) — ✈️ Check-out & Voo de Retorno:** Devolver SUV no aeroporto MCO às 15h30 e embarque no voo Delta DL 1742 às 18h45 rumo ao Brasil!
+* **📏 Perfil Atualizado da Família:** **Marcelo** (44a) • **Thalita** (41a) • **Miguel** (7a, **1,32 m / 52"**) • **Isabela** (5a, **1,19 m / ~47"**).
+* **⚖️ Regra de Ouro:** Atrações mais pesadas/radicais ficam **apenas para o Papai Marcelo via *Single Rider* gratuito** (evitando filas pagas de *Single Pass* à parte).
+
+### 📅 Cronograma Detalhado dos 20 Dias (Parques + Dias Livres com Horários)
+
+* **12/12 (Sáb) — ✈️ Chegada, SUV & Carrinho:**
+  * `20h30`: Pouso em **Tampa (TPA)** ➔ retirada do SUV Chevrolet Traverse na **Avis** (`X4X9T9M`).
+  * `21h30–22h45`: Deslocamento até o **Homewood Suites by Hilton I-Drive** (`8745 International Dr` • estacionamento grátis).
+  * `22h45`: Check-in + retirar o carrinho **BOB Duplo (Lin Rentals #6638)** no Bell Stand/recepção.
+* **13/12 (Dom) — 🎂 Aniversário do Marcelo & Compras Base:**
+  * `07h00`: **Agendar Lightning Lane Multi Pass** do Magic Kingdom (16/12) no app *My Disney Experience*!
+  * `08h30–10h30`: Café buffet do hotel + manhã na piscina aquecida.
+  * `11h00–13h30`: Compras base no **Walmart Turkey Lake** (`8990 Turkey Lake Rd`) + **Dollar Tree** (água, frutas, snacks, capas de chuva, lembrancinhas).
+  * `19h00–21h30`: **Jantar de Aniversário no Hard Rock Cafe Orlando** (Universal CityWalk — estacionamento grátis após 18h).
+* **14/12 (Seg) — 🎡 PARQUE 1: Universal Studios + Islands of Adventure (2-em-1) (`08h15–21h00`):**
+  * **Manhã (Universal Studios):** *Minion Mayhem* (`102 cm` — os 4 ✅), *Transformers 3D* (`102 cm` — os 4 ✅), *DreamWorks Land* (Gabby + Trolls + fotos Shrek/Burro), *Animal Actors*, *E.T. Adventure*, **Beco Diagonal: *Escape from Gringotts*** (`107 cm` — **os 4 ✅**, sem parada Butterbeer; *Mummy* opcional só Marcelo Single Rider) e trem *Hogwarts Express*.
+  * **Tarde (Islands):** Almoço no *Três Vassouras* + *Hagrid’s* (só Marcelo Single Rider), *Flight of the Hippogriff* (`92 cm` — os 4 ✅), *Raptor Encounter* (Blue) + *Discovery Center* + *VelociCoaster* (só Marcelo Single Rider), *Seuss Landing* (*Trolley*, *Carrossel*, *One Fish*, *Cat in the Hat*), *Spider-Man 3D* (`102 cm` — os 4 ✅) e *Hulk* (só Marcelo Single Rider). Jantar no *Toothsome Chocolate Emporium*.
+* **15/12 (Ter) — 🎄 DESCANSO 1: Lake Eola + Natal Gratuito no Dr. Phillips Center:**
+  * `09h00–13h30`: Acordar sem despertador, café do hotel e piscina.
+  * `15h00–17h15`: **Lake Eola Park** (Downtown Orlando) — **pedalinhos de cisne**, alimentar os cisnes e parquinho infantil.
+  * `17h30–20h30`: **Frontyard Holiday Festival** no Dr. Phillips Center (`445 S Magnolia Ave`) — **100% GRATUITO** com neve artificial todas as noites, filmes de Natal no telão, música ao vivo, fogueiras e comidinhas!
+* **16/12 (Qua) — 🎡 PARQUE 2: Disney’s Magic Kingdom (`08h15–20h45` — Dia Regular Sem Festa!):**
+  * **Manhã (Fantasyland):** *Peter Pan*, *Sete Anões* (`97 cm` — os 4 ✅), *Princess Fairytale Hall*, *Enchanted Tales with Belle* (Isabela atua!), *Mickey’s PhilharMagic* (cinema 4D).
+  * **Almoço & Tarde:** *Columbia Harbour House* (2º andar) ➔ **Big Thunder Mountain** (renovada 2026, `97 cm` — os 4 ✅) + **Pirates of the Caribbean** (os 4 ✅) ➔ Parada **Festival of Fantasy (15h00)** ➔ *Pequena Sereia* & *Dumbo* ➔ *Buzz Lightyear* & *PeopleMover* ➔ *TRON* (só Marcelo).
+  * **20h00:** Show de fogos **Happily Ever After** no Castelo!
+* **17/12 (Qui) — 🎡 PARQUE 3: Universal Epic Universe (`08h30–19h30`):**
+  * *Super Nintendo World*: *Mario Kart* (`102 cm` — os 4 ✅), *Yoshi’s Adventure* (`87 cm` — os 4 ✅) e *Donkey Kong Mine-Cart Madness* (`102 cm` — os 4 ✅). Almoço no *Toadstool Cafe*.
+  * *Isle of Berk*: Show *The Untrainable Dragon* (Broadway), *Fyre Drill* e *Hiccup’s Wing Gliders* (`102 cm` — os 4 ✅).
+  * *Ministério da Magia* (`102 cm` — os 4 ✅) + *Constellation Carousel* (fotos à noite em família) + *Stardust Racers* (só Marcelo Single Rider).
+* **18/12 (Sex) — 🛍️ DESCANSO 2: Compras Sem Tumulto em Winter Garden:**
+  * `09h30–13h00`: **Winter Garden Village** (centro aberto dos moradores: *Ross, Marshalls, Target, Nike, Best Buy*).
+  * `13h15–15h30`: Almoço no **Plant Street Market** (*Crooked Can IPA* + parquinho infantil).
+  * `16h00–18h00`: Parada rápida na **Disney’s Character Warehouse** (Premium Outlets I-Drive).
+* **19/12 (Sáb) — 🎡 PARQUE 4: Disney’s Animal Kingdom (`08h00–16h30`):**
+  * *Wilderness Explorers* (escoteiro para Miguel) ➔ *Kilimanjaro Safaris* ➔ *Festival of the Lion King* ➔ *Rafiki’s Planet Watch*: **NOVO *Bluey & Bingo*** + *The Animation Experience* (desenho oficial Disney) + fazendinha.
+  * Almoço *Flame Tree BBQ* ➔ **NOVO *Zootopia: Better Zoogether!*** (Árvore da Vida, substitui o fechado *The Boneyard*) + fotos Mickey/Minnie ➔ *Pandora* (*Na’vi River* com os 4 + *Flight of Passage* só Marcelo). Saída às `16h30` para piscina!
+* **20/12 (Dom) — ✨ DESCANSO 3: Disney Springs (Dia 1) + *Dazzling Nights*:**
+  * `09h30–12h30`: Manhã livre na piscina + descanso (ou *Ulta/Sephora*).
+  * `14h00–17h45`: **Disney Springs — Parte 1 (Orange Garage, West Side):** *M&M’s Store*, *Star Wars Outpost*, *Coca-Cola Rooftop*, balão *Aerophile* e **The BOATHOUSE** para ver os carros-barco **Amphicars** na água!
+  * `18h30–20h45`: **Dazzling Nights no Harry P. Leu Gardens** — floresta iluminada de Natal com boneco de neve de 15m, túnel de luzes e neve caindo! *(Ingresso antecipado com hora marcada).*
+* **21/12 (Seg) — 🎡 PARQUE 5: Disney’s EPCOT (`08h30–21h30` — Sentido Horário Anti-Ziguezague):**
+  * *Spaceship Earth* ➔ *The Seas/Nemo* & *Crush* ➔ *Soarin’* (`102 cm` — os 4 ✅) ➔ *Moana* (família) + *Guardians Cosmic Rewind* (só Marcelo fila normal, sem Fila Virtual/Single Pass pago) ➔ **Test Track 3.0** (`102 cm` — os 4 ✅ via Single Rider/LL).
+  * **Países em sentido horário:** **Noruega** (*Frozen Ever After*) ➔ **Itália** (Almoço *Via Napoli*) ➔ *DuckTales* no celular ➔ **França** (*Remy’s Ratatouille*) ➔ **Luminous (21h00)**.
+* **22/12 (Ter) — 🎡 PARQUE 6: Disney’s Hollywood Studios (`08h15–21h00`):**
+  * *Toy Story Land* (*Slinky Dog*, *Toy Story Mania!* 4D, *Alien Saucers*) ➔ *Animation Courtyard*: **Disney Jr. Mickey Mouse Clubhouse Live!** + **NOVO *The Little Mermaid – A Musical Adventure*** ➔ *Star Wars* (*Rise of the Resistance* `102 cm` — os 4 ✅ + *Millennium Falcon* missão *Mandalorian & Grogu*).
+  * Almoço *Woody’s Lunch Box* ➔ *Frozen Sing-Along* (neve real) ➔ *Runaway Railway* ➔ **Rock ’n’ Roller Coaster Muppets (Edição Natal)** (só Marcelo no Single Rider gratuito) ➔ **Fantasmic! (20h00)**.
+* **23/12 (Qua) — 🚡 DESCANSO 4: Winter Park + Skyliner (Relâmpago McQueen) & BoardWalk:**
+  * `09h30–14h30`: Café na *Park Ave* (Winter Park) + passeio de barco **Scenic Boat Tour** (`10h` ou `11h`) pelos canais e lagos + almoço tranquilo.
+  * `15h30–18h30`: Estacionar grátis no **Disney’s BoardWalk** ➔ pegar o teleférico gratuito **Disney Skyliner** até o **Art of Animation Resort** (fotos do Miguel com **Relâmpago McQueen e Mate** em tamanho real!) ➔ voltar ao entardecer no **BoardWalk** para pizza/sorvete!
+* **24/12 (Qui) — 🎄 DESCANSO 5: Véspera de Natal em Família:**
+  * `09h30–13h00`: Piscina aquecida e manhã relax no hotel.
+  * `14h00–16h30`: Tour gratuito de Monorail pelos **Resorts Deluxe Disney** (Casa gigante de *Gingerbread* no **Grand Floridian** e decoração no **Contemporary**).
+  * `18h30–22h00`: **Ceia especial de Natal na suíte equipada** + troca de presentes!
+* **25/12 (Sex) — 🎅 DESCANSO 6: Dia de Natal em Celebration:**
+  * `10h00–14h00`: Manhã tranquila abrindo presentes e almoço especial.
+  * `16h00–20h30`: **Celebration Town Center (*Now Snowing*):** Caminhada à beira do lago, carruagens e a famosa **neve artificial de sabão** caindo na rua principal!
+* **26/12 (Sáb) — 🛍️ DESCANSO 7: Boxing Day + Crayola Experience:**
+  * `10h00–13h30`: Saldões pós-Natal no **The Florida Mall**.
+  * `13h45–16h30`: Almoço no **The Cheesecake Factory** + **Crayola Experience** dentro do shopping (26 estações criativas para Miguel e Isabela).
+* **27/12 (Dom) — 🐬 PARQUE 7: SeaWorld Orlando (`09h00–19h00` — Volta Horária Limpa):**
+  * Entrada ➔ *Stingray Lagoon* (tocar arraias) ➔ *Dolphin Adventures* (`11h00`) ➔ *Antarctica (Pinguins)* + **Penguin Trek** (`107 cm` — os 4 ✅) ➔ Almoço *Sharks Underwater Grill* ➔ *Sesame Street Land* (+ *Christmas Parade* + *Expedition Odyssey / SEAQuest*) ➔ *Orca Encounter* / *Miracles* ➔ *Bayside*: *Winter Wonderland on Ice* (`17h45`) + Fogos *Holiday Reflections* (`18h45`).
+* **28/12 (Seg) — 🏁 DESCANSO 8 (Flexível): Daytona Speedway OU Piscina:**
+  * `09h00–16h00` (Opção A): Bate-volta a **Daytona Beach** — Tour oficial na pista inclinada do **Daytona International Speedway (NASCAR)** + almoço no píer à beira-mar. *(Opção B: Dia de piscina e descanso antes de Tampa).*
+* **29/12 (Ter) — 🦒 PARQUE 8: Busch Gardens Tampa (`07h45–18h30` — Volta Circular Limpa):**
+  * `07h45`: Saída de Orlando de SUV (`~1h15`). *(SkyRide fechado em dez/2026).*
+  * *Nairobi*: **Serengeti Express Train** + *Animal Care Center* ➔ *Pantopia*: **Wild Oasis** (`97 cm` — os 4 ✅) + **Phoenix Rising** (`107 cm` — os 4 ✅) ➔ Almoço *Zambia Smokehouse* + *SheiKra* (só Marcelo) ➔ *Sesame Street Safari of Fun* + Cangurus ➔ **Cobra’s Curse** (`107 cm` — os 4 ✅) + *Iron Gwazi* (só Marcelo) ➔ `17h00` retorno seguro a Orlando!
+* **30/12 (Qua) — 🛍️ DESCANSO 9: Disney Springs (Dia 2 — Marketplace & Natal) + Malas:**
+  * `10h30–16h00`: **Disney Springs — Parte 2 (Lime Garage):** **Christmas Tree Stroll** (caça às árvores de Natal), *World of Disney*, *LEGO Store* (dragão na água), almoço no **T-REX Cafe** (ou **The Polite Pig** Brisket/IPA), *Ghirardelli* e *Days of Christmas*.
+  * `16h30–21h00`: Arrumação e pesagem das malas (23 kg).
+* **31/12 (Qui) — ✈️ Check-out & Retorno:**
+  * `07h00`: Deixar o carrinho **BOB Duplo** no Bell Stand/recepção (regra Lin Rentals).
+  * `11h00`: Check-out ➔ últimas compras/almoço ➔ `15h30` Devolver SUV na **Avis (MCO)** ➔ Voo Delta `DL 1742` às `18h45` rumo ao Brasil!
 
 
----
 
 ## 6. O Guia de Brisket & Melhores IPAs para o Papai Marcelo 🍺🥩
 

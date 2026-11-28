@@ -1002,19 +1002,19 @@
     .map-pin-btn {
       position: absolute;
       transform: translate(-50%, -50%);
-      width: 26px;
-      height: 26px;
+      width: 21px;
+      height: 21px;
       border-radius: 50%;
       background: #0f172a;
       color: #ffffff;
-      border: 2.5px solid #38bdf8;
-      font-size: 0.75rem;
+      border: 1.5px solid #38bdf8;
+      font-size: 0.68rem;
       font-weight: 800;
       display: flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.65);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.45);
       transition: transform 0.2s, background 0.2s, border-color 0.2s;
       padding: 0;
     }
@@ -1025,8 +1025,8 @@
       background: #f59e0b;
       color: #0f172a;
       border-color: #ffffff;
-      transform: translate(-50%, -50%) scale(1.25);
-      box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.45), 0 4px 12px rgba(0,0,0,0.8);
+      transform: translate(-50%, -50%) scale(1.22);
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.35), 0 2px 6px rgba(0,0,0,0.55);
       z-index: 5;
     }
     .map-step-strip {
@@ -1410,7 +1410,7 @@
               <div class="park-date">Terça, 29 de Dezembro</div>
               <div class="park-title">Busch Gardens Tampa Bay</div>
               <div style="font-size: 0.8rem; color: var(--text-muted);">
-                Trenzinho Serengeti Express (girafas e zebras), Vila Sésamo, Cangurus, Teleférico e Montanhas-Russas.
+                Trem Safári Serengeti, Wild Oasis, Phoenix Rising (4x), Vila Sésamo, Cobra’s Curse e Gwazi/SheiKra.
               </div>
             </div>
             <div class="park-meta">
@@ -1419,6 +1419,26 @@
             </div>
           </div>
         </div>
+
+        <div class="park-card" onclick="navigateTo('tab-disneysprings')">
+          <div class="park-header" style="background-image: url('maps/disney_springs_flow.jpg');">
+            <span class="park-badge" style="background: rgba(16, 185, 129, 0.9); color: #fff;">Disney Springs (2 Dias)</span>
+          </div>
+          <div class="park-body">
+            <div>
+              <div class="park-date">Dom 20/12 &amp; Qua 30/12</div>
+              <div class="park-title">Disney Springs + Mapa PDF &amp; Natal</div>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">
+                Dia 1 (West Side/Amphicars + Dazzling Nights) &amp; Dia 2 (Marketplace/T-REX/LEGO/Árvores de Natal).
+              </div>
+            </div>
+            <div class="park-meta">
+              <span>🎟️ Entrada &amp; Estac. Grátis</span>
+              <span class="prob-tag">🟢 99,5% Sucesso</span>
+            </div>
+          </div>
+        </div>
+
 
       </div>
 
@@ -4803,7 +4823,7 @@
         <div class="step-dot"></div>
         <div class="step-card">
           <div class="step-header">
-            <span class="step-name">1. Fila Virtual Guardians of the Galaxy: Cosmic Rewind</span>
+            <span class="step-name">1. Guardians of the Galaxy: Cosmic Rewind (Fila Normal / Sem Fila Virtual)</span>
             <span class="step-prob">⏱️ 30 segundos no celular</span>
           </div>
           <div class="step-meta-pills" style="display:flex; gap:6px; flex-wrap:wrap; margin:6px 0;">
@@ -5945,6 +5965,83 @@
       </div>
     </div>
 
+    <!-- ========================================== -->
+    <!-- ABA DISNEY SPRINGS (2 DIAS + PDF OFICIAL)  -->
+    <!-- ========================================== -->
+    <div id="tab-disneysprings" class="tab-view">
+      <button class="back-btn" onclick="navigateTo('tab-dashboard')">⬅️ Voltar para Home</button>
+
+      <div class="glass-card" style="border-left: 5px solid #10b981;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 10px;">
+          <div>
+            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+              <span class="tag tag-green" style="font-weight: 700;">2 DIAS COM CALMA (SEM INGRESSO)</span>
+              <a href="maps/disney_springs_map.pdf" target="_blank" class="tag tag-blue" style="text-decoration:none; font-weight:700;">📄 Abrir Mapa Oficial em PDF ↗</a>
+            </div>
+            <h2 style="font-size: 1.45rem; font-weight: 800; color: #fff; margin-top: 6px;">🛍️ Disney Springs — Guia 2 Dias &amp; Natal</h2>
+            <div style="font-size: 0.85rem; color: var(--text-muted);">Dia 1: Domingo 20/12 (West Side + Dazzling Nights) • Dia 2: Quarta 30/12 (Marketplace + Natal)</div>
+          </div>
+          <span class="tag tag-green" style="font-size: 0.9rem; font-weight: 700;">Estacionamento: 🟢 Grátis</span>
+        </div>
+      </div>
+
+      <div class="focused-map-box" id="focused-map-disneysprings"></div>
+
+      <h3 style="font-size: 1.15rem; font-weight: 700; margin: 18px 0 12px 0;">🟦 Dia 1 — Domingo 20/12 (West Side &amp; The Landing + Dazzling Nights)</h3>
+      <div class="timeline-step">
+        <div class="step-time-col"><div class="step-time">14h00</div><div style="font-size:0.65rem;color:var(--text-muted);">West Side</div></div>
+        <div class="step-dot" style="background:#38bdf8;"></div>
+        <div class="step-card">
+          <div class="step-header"><span class="step-name">1. Chegada pela Orange Garage &amp; M&amp;M’s / Star Wars</span><span class="step-prob">🅿️ Grátis</span></div>
+          <div class="step-details">Estacionar na <strong>Orange Garage</strong> (acesso direto ao West Side). Visitar a parede gigante da <em>M&amp;M’s Store</em>, <em>Star Wars Galactic Outpost</em> e subir no terraço da <em>Coca-Cola Store Rooftop</em>.</div>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-time-col"><div class="step-time">15h30</div><div style="font-size:0.65rem;color:var(--text-muted);">The Landing</div></div>
+        <div class="step-dot" style="background:#38bdf8;"></div>
+        <div class="step-card">
+          <div class="step-header"><span class="step-name">2. Balão Aerophile &amp; Carros-Barco Amphicars (BOATHOUSE)</span><span class="step-prob">🚗🌊 Destaque Miguel</span></div>
+          <div class="step-details">Ver o famoso balão cativo gigante subindo sobre o lago e ir ao deck do <strong>The BOATHOUSE</strong> assistir aos <em>Amphicars</em> (carros antigos conversíveis que descem a rampa e navegam na água!).</div>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-time-col"><div class="step-time">18h30</div><div style="font-size:0.65rem;color:var(--text-muted);">Leu Gardens</div></div>
+        <div class="step-dot" style="background:#f59e0b;"></div>
+        <div class="step-card" style="border-left: 3px solid #f59e0b;">
+          <div class="step-header"><span class="step-name">3. ✨ Dazzling Nights no Harry P. Leu Gardens (Especial Natal)</span><span class="step-prob">❄️ 18h30–20h45</span></div>
+          <div class="step-details">50 acres de floresta iluminada com boneco de neve de 15m, túnel de luzes de 18m, Reino de Cristal e neve artificial caindo! (Comprar ingresso antecipado com hora marcada).</div>
+        </div>
+      </div>
+
+      <h3 style="font-size: 1.15rem; font-weight: 700; margin: 22px 0 12px 0;">🟩 Dia 2 — Quarta 30/12 (Marketplace, Natal &amp; Despedida)</h3>
+      <div class="timeline-step">
+        <div class="step-time-col"><div class="step-time">10h30</div><div style="font-size:0.65rem;color:var(--text-muted);">Marketplace</div></div>
+        <div class="step-dot" style="background:#10b981;"></div>
+        <div class="step-card">
+          <div class="step-header"><span class="step-name">1. Chegada pela Lime Garage &amp; World of Disney</span><span class="step-prob">🅿️ Grátis</span></div>
+          <div class="step-details">Estacionar na <strong>Lime Garage</strong> (sai direto no coração de compras). Passear com calma na maior loja Disney do mundo (<em>World of Disney</em>) e pegar o mapa gratuito do <em>Christmas Tree Stroll</em>.</div>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-time-col"><div class="step-time">12h00</div><div style="font-size:0.65rem;color:var(--text-muted);">Almoço</div></div>
+        <div class="step-dot" style="background:#10b981;"></div>
+        <div class="step-card">
+          <div class="step-header"><span class="step-name">2. LEGO Store (Dragão) &amp; Almoço T-REX Cafe / The Polite Pig</span><span class="step-prob">🦕🍖 Família</span></div>
+          <div class="step-details">Ver o dragão de LEGO gigante na água, montar carrinhos na <em>LEGO Store</em> e almoçar cercado por dinossauros animatrônicos no <strong>T-REX Cafe</strong> (ou Brisket + IPA no <strong>The Polite Pig</strong>).</div>
+        </div>
+      </div>
+      <div class="timeline-step">
+        <div class="step-time-col"><div class="step-time">14h00</div><div style="font-size:0.65rem;color:var(--text-muted);">Natal</div></div>
+        <div class="step-dot" style="background:#10b981;"></div>
+        <div class="step-card">
+          <div class="step-header"><span class="step-name">3. Ghirardelli, Days of Christmas &amp; Christmas Tree Stroll</span><span class="step-prob">🎄 Grátis</span></div>
+          <div class="step-details">Sorvete/chocolate quente na <em>Ghirardelli</em>, loja de Natal <em>Disney’s Days of Christmas</em>, carrossel do Marketplace e encerramento da caça às árvores de Natal temáticas!</div>
+        </div>
+      </div>
+    </div>
+
+
+
   </main>
 
     <!-- Bottom Navigation Bar com 9 Abas -->
@@ -6223,156 +6320,196 @@
     universal_studios: {
       img: 'maps/universal_twopark_flow.jpg',
       alt: 'Mapa Focado Universal Studios Florida',
-      title: '☀️ 1. Manhã: Universal Studios Florida (08h30–12h00)',
+      title: '☀️ 1. Manhã: Universal Studios Florida (08h30–12h45)',
       steps: [
-        { x: 11.5, y: 54.5, time: '08h35–09h15', name: 'Despicable Me: Minion Mayhem', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~10–15 min', stroller: 'Stroller Parking em frente à entrada dos Minions (área coberta).', tip: 'Chegue cedo! Ao sair, tire foto com os Minions na lojinha.' },
-        { x: 23.0, y: 49.0, time: '09h20–09h55', name: 'Transformers: The Ride 3D', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~15–20 min', stroller: 'Estacionamento de carrinhos à esquerda da fachada do prédio.', tip: 'Batalha de robôs gigantes; confira a fila de encontro com Optimus Prime na saída!' },
-        { x: 38.5, y: 76.0, time: '10h05–10h40', name: 'A Casa Mágica da Gabby + Trolls', height: 'Miguel ✅ / Isabela ✅ (Livre / 92cm)', wait: '~10–15 min', stroller: 'Área ampla de carrinhos na entrada da DreamWorks Land.', tip: 'Encontro ao vivo com a Gabby para a Isabela + montanha-russa suave Trolls!' },
-        { x: 35.5, y: 63.5, time: '10h45–11h10', name: 'Animal Actors on Location!', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Show sentado', stroller: 'Deixe o BOB Duallie no corredor lateral antes da entrada do teatro.', tip: 'Show na sombra com cães, gatos e araras de cinema — pausa deliciosa para as crianças.' },
-        { x: 33.5, y: 67.5, time: '11h10–11h25', name: 'E.T. Adventure', height: 'Miguel ✅ / Isabela ✅ (86cm)', wait: '~10 min', stroller: 'Estacionamento na entrada da floresta do E.T.', tip: 'Voo suave de bicicleta sobre as estrelas; informe os nomes na fila para o E.T. se despedir!' },
-        { x: 49.0, y: 27.0, time: '11h30–12h10', name: 'Beco Diagonal & Butterbeer', height: 'Família Toda (Livre)', wait: 'Passeio', stroller: 'Leve o carrinho pelo Beco Diagonal; estacione apenas se entrar em Gringotts.', tip: 'Veja o dragão soltar fogo de verdade no topo do banco e prove a Butterbeer Frozen!' },
-        { x: 43.5, y: 34.0, time: '12h15–12h50', name: 'Hogwarts Express ➔ Islands of Adventure', height: 'Família Toda (Livre)', wait: '~15 min', stroller: 'O BOB Duallie vai dobrado ou no vagão de bagagem direto até Hogsmeade!', tip: 'Embarque na Plataforma 9¾ para cruzar até o Islands of Adventure com efeitos mágicos na janela!' }
+        { x: 11.5, y: 54.5, time: '08h35–09h10', name: 'Despicable Me: Minion Mayhem', height: 'Miguel 1,32m ✅ / Isabela 1,19m ✅ (102cm)', wait: '~10–15 min', stroller: 'Stroller Parking em frente à entrada dos Minions (área coberta).', tip: 'Chegue cedo! Tire foto com os Minions na saída.' },
+        { x: 23.0, y: 49.0, time: '09h15–09h50', name: 'Transformers: The Ride 3D', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~15–20 min', stroller: 'Estacionamento à esquerda da fachada do prédio.', tip: 'Batalha de robôs gigantes; confira foto com Optimus Prime na saída!' },
+        { x: 38.5, y: 76.0, time: '09h55–10h40', name: 'DreamWorks: Gabby + Trolls + Shrek/Burro', height: 'Miguel ✅ / Isabela ✅ (Livre / 92cm)', wait: '~10–15 min', stroller: 'Área ampla de carrinhos na entrada da DreamWorks Land.', tip: 'Encontro com a Gabby para Isabela + Trolls Trollercoaster + fotos hilárias com Shrek e Burro!' },
+        { x: 35.5, y: 63.5, time: '10h45–11h10', name: 'Animal Actors on Location!', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Show sentado', stroller: 'Deixe o BOB Duallie no corredor lateral antes do teatro.', tip: 'Show na sombra com bichinhos treinados — pausa deliciosa para as crianças.' },
+        { x: 33.5, y: 67.5, time: '11h10–11h25', name: 'E.T. Adventure', height: 'Miguel ✅ / Isabela ✅ (87cm)', wait: '~10 min', stroller: 'Estacionamento na entrada da floresta do E.T.', tip: 'Voo suave de bicicleta nas estrelas; informe os nomes para o E.T. se despedir!' },
+        { x: 49.0, y: 27.0, time: '11h30–12h15', name: 'Beco Diagonal: Escape from Gringotts', height: 'Miguel ✅ / Isabela ✅ (107cm)', wait: '~30–40 min', stroller: 'Estacionar fora antes de entrar no banco dos duendes.', tip: 'Sem parada Butterbeer para ganhar tempo! Isabela (1,19m) já entra no Gringotts! (Mummy 122cm opcional só Marcelo Single Rider).' },
+        { x: 43.5, y: 34.0, time: '12h20–12h50', name: 'Hogwarts Express ➔ Islands of Adventure', height: 'Família Toda (Livre)', wait: '~15 min', stroller: 'O BOB Duallie vai no trem direto até Hogsmeade!', tip: 'Embarque na Plataforma 9¾ sentado no ar-condicionado.' }
       ]
     },
     universal_islands: {
       img: 'maps/islands_of_adventure_flow.jpg',
       alt: 'Mapa Focado Universal Islands of Adventure',
-      title: '🦕 2. Tarde: Universal Islands of Adventure (12h55–19h00)',
+      title: '🦕 2. Tarde: Islands of Adventure (12h55–19h00)',
       steps: [
-        { x: 43.0, y: 33.0, time: '12h55–13h55', name: 'Desembarque Hogsmeade & Almoço Três Vassouras', height: 'Família Toda', wait: 'Almoço', stroller: 'Estacionamento ao lado da entrada do Três Vassouras.', tip: 'Costelinhas assadas, frango defumado e milho no Three Broomsticks climatizado!' },
-        { x: 41.0, y: 24.0, time: '14h00–14h20', name: 'Flight of the Hippogriff', height: 'Miguel ✅ / Isabela ✅ (92cm)', wait: '~15 min', stroller: 'Estacionamento na entrada da cabana do Hagrid.', tip: 'Montanha-russa suave do Hipogrifo para a família inteira junta!' },
-        { x: 32.0, y: 29.0, time: '14h25–14h50', name: 'Raptor Encounter: Encontro com a Blue', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15 min', stroller: 'Mantenha o carrinho perto para fotos na cerca de Jurassic Park.', tip: '💎 Destaque Miguel: Encontro cara a cara com a Velociraptor Blue animatrônica hiper-realista!' },
-        { x: 34.0, y: 35.0, time: '14h55–15h25', name: 'Discovery Center & VelociCoaster (Marcelo)', height: 'Marcelo ✅ / Crianças no Discovery (130cm)', wait: 'Single Rider 12m', stroller: 'Thalita e crianças descansam no Discovery Center com ar-condicionado e fósseis de T-Rex.', tip: 'Marcelo faz a VelociCoaster (112 km/h) via Single Rider enquanto as crianças veem filhote de dinossauro nascendo na incubadora!' },
-        { x: 44.0, y: 55.0, time: '15h30–16h45', name: 'Seuss Landing (Trenzinho, Carrossel & Peixinhos)', height: 'Miguel ✅ / Isabela ✅ (Livre / 92cm)', wait: '~10–15 min', stroller: 'Circulação total com o carrinho por toda a vila colorida.', tip: '💎 Paraíso da Isabela: The High in the Sky Seuss Trolley Train Ride (trenzinho aéreo), Caro-Seuss-el e One Fish Two Fish!' },
-        { x: 28.0, y: 57.0, time: '16h50–17h35', name: 'The Amazing Adventures of Spider-Man', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~15–20 min', stroller: 'Stroller Parking em frente à entrada na Marvel Super Hero Island.', tip: 'Simulador 3D espetacular com o Homem-Aranha saltando no capô do carro da família!' },
-        { x: 29.0, y: 68.0, time: '17h40–18h30', name: 'The Incredible Hulk Coaster (Marcelo)', height: 'Marcelo ✅ / Crianças ❌ (138cm)', wait: 'Single Rider 12m', stroller: 'Thalita e crianças passeiam nas lojinhas da Marvel e tiram fotos com super-heróis.', tip: 'Disparo de 0 a 65 km/h em 2 segundos via Single Rider! Às 18h45 saída para jantar no Toothsome Chocolate Emporium no CityWalk.' }
+        { x: 42.0, y: 34.0, time: '12h55–13h50', name: 'Almoço Três Vassouras & Hagrid’s (Marcelo)', height: 'Almoço 4x / Hagrid 122cm (Só Marcelo)', wait: 'Single Rider', stroller: 'Estacionamento ao lado do Three Broomsticks.', tip: 'Almoço climatizado. Hagrid’s Motorbike Adventure fica para o Marcelo via Single Rider!' },
+        { x: 38.0, y: 24.0, time: '13h55–14h20', name: 'Flight of the Hippogriff', height: 'Miguel ✅ / Isabela ✅ (92cm)', wait: '~15 min', stroller: 'Estacionamento na entrada da cabana do Hagrid.', tip: 'Montanha-russa familiar suave do Hipogrifo com os 4 juntos!' },
+        { x: 28.0, y: 25.5, time: '14h25–14h50', name: 'Raptor Encounter (Blue) & Camp Jurassic', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15 min', stroller: 'Perto para fotos na cerca de Jurassic Park.', tip: '💎 Destaque Miguel: Encontro com a Velociraptor Blue! (Opcional: Pteranodon Flyers 92–142cm se fila <= 25m).' },
+        { x: 31.5, y: 34.5, time: '14h55–15h35', name: 'Discovery Center & VelociCoaster (Marcelo)', height: 'Apenas Marcelo na VelociCoaster (130cm)', wait: 'Single Rider 12m', stroller: 'Thalita e crianças descansam no Discovery Center vendo incubadora e fósseis.', tip: 'Regra mantida: atração pesada só o Marcelo via Single Rider gratuito!' },
+        { x: 44.0, y: 55.0, time: '15h45–16h55', name: 'Seuss Landing (Trolley, Carrossel & Cat in the Hat)', height: 'Miguel ✅ / Isabela ✅ (Livre / 92cm)', wait: '~10–15 min', stroller: 'Circulação total com o carrinho.', tip: '💎 Paraíso Isabela: Trenzinho aéreo, Caro-Seuss-el, One Fish Two Fish e The Cat in the Hat (ar-condicionado)!' },
+        { x: 25.0, y: 58.0, time: '17h05–17h40', name: 'The Amazing Adventures of Spider-Man', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~15–20 min', stroller: 'Stroller Parking em frente à entrada na Marvel.', tip: 'Simulador 3D espetacular com os 4 juntos! (Skull Island e Doctor Doom ignorados).' },
+        { x: 29.0, y: 68.0, time: '17h45–18h30', name: 'The Incredible Hulk Coaster (Apenas Marcelo)', height: 'Apenas Marcelo (138cm)', wait: 'Single Rider 12m', stroller: 'Família passeia nas lojas da Marvel.', tip: 'Disparo de 0 a 65 km/h em 2s via Single Rider! Às 18h45 jantar no Toothsome Chocolate Emporium.' }
       ]
     },
     magickingdom: {
       img: 'maps/magic_kingdom_master_map.jpg',
       alt: 'Mapa Focado Magic Kingdom',
-      title: 'Rota Anti-Ziguezague Magic Kingdom (Fantasyland ➔ Tomorrowland)',
+      title: 'Rota Anti-Ziguezague Magic Kingdom (Fantasyland ➔ Adventure/Frontier ➔ Tomorrowland)',
       steps: [
-        { x: 23.0, y: 74.0, time: '08h45–09h00', name: 'Main Street & Foto no Castelo', height: 'Família Toda', wait: 'Livre', stroller: 'Circule livremente com o BOB Duallie até a Fantasyland.', tip: 'Foto clássica com o Castelo antes da multidão da tarde.' },
-        { x: 21.5, y: 37.5, time: '09h05–09h35', name: 'Peter Pan’s Flight', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15–25 min', stroller: 'Stroller Parking em frente ao Carrossel / lado do Rapunzel Restrooms.', tip: 'Voo mágico no navio pirata sobre Londres iluminada.' },
-        { x: 28.0, y: 33.0, time: '09h40–10h15', name: 'Seven Dwarfs Mine Train', height: 'Miguel ✅ / Isabela ✅ (97cm)', wait: '~20–30 min', stroller: 'Estacionamento dedicado à direita, próximo ao Pooh.', tip: 'Montanha-russa suave dos Sete Anões com carrinhos que balançam nas curvas.' },
-        { x: 24.5, y: 41.5, time: '10h25–11h10', name: 'Princess Fairytale Hall', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15–20 min', stroller: 'Mesmo estacionamento da Fantasyland central.', tip: 'Abraços e autógrafos reais da Isabela com Cinderela, Rapunzel, Tiana e Elena!' },
-        { x: 27.5, y: 31.0, time: '11h20–12h00', name: 'Enchanted Tales with Belle', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~20 min', stroller: 'Estacionamento logo em frente à entrada da cabana do Maurice.', tip: '💎 Destaque Isabela: ela entra pelo espelho mágico, atua com a Bela e ganha marcador!' },
-        { x: 18.5, y: 43.0, time: '12h20–13h25', name: 'Almoço: Columbia Harbour House', height: 'Família Toda', wait: 'Mobile Order', stroller: 'Deixar o carrinho na área de Liberty Square em frente ao restaurante.', tip: 'Peça pelo app antes de chegar; suba ao 2º andar super silencioso e climatizado!' },
-        { x: 33.0, y: 28.5, time: '13h35–14h25', name: 'Pequena Sereia & Dumbo', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10–15 min', stroller: 'Stroller Parking em frente à Gruta da Ariel / Storybook Circus.', tip: 'No Dumbo, as crianças brincam no parquinho coberto com ar-condicionado enquanto esperam!' },
-        { x: 33.5, y: 57.0, time: '15h50–16h20', name: 'Buzz Lightyear Space Ranger Spin', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15 min', stroller: 'Estacionamento em frente à loja Star Traders / Buzz.', tip: 'Batalha de laser contra o Zurg; Miguel e Marcelo disputam quem faz mais pontos!' },
-        { x: 35.5, y: 54.0, time: '16h25–16h45', name: 'Tomorrowland PeopleMover', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Zero fila', stroller: 'Estacionamento ao lado da rampa de acesso central da Tomorrowland.', tip: '💎 Descanso da Família: trenzinho aéreo relaxante que entra dentro do TRON e Space Mountain!' },
-        { x: 39.5, y: 32.5, time: '17h10–17h50', name: 'TRON Lightcycle / Run (Marcelo)', height: 'Marcelo ✅ / Crianças ❌ (122cm)', wait: 'Single Pass', stroller: 'Thalita e crianças aguardam com sorvete no Plaza Ice Cream na Main Street.', tip: 'Moto luminosa super veloz com lançamento no escuro.' },
-        { x: 23.0, y: 51.0, time: '19h45–20h30', name: 'Fogos Happily Ever After (20h00)', height: 'Família Toda', wait: 'Show 20h00', stroller: 'Mantenha as crianças sentadas no BOB Duallie ou no colo próximo ao jardim central.', tip: 'Chegue 25 min antes no gramado do Hub para ver projeções no castelo e fogos!' }
+        { x: 23.0, y: 74.0, time: '08h45–09h00', name: 'Main Street & Foto no Castelo', height: 'Família Toda', wait: 'Livre', stroller: 'Circule livremente com o BOB Duallie.', tip: 'Foto clássica com o Castelo antes da multidão.' },
+        { x: 21.5, y: 37.5, time: '09h05–09h35', name: 'Peter Pan’s Flight', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15–25 min', stroller: 'Stroller Parking em frente ao Carrossel.', tip: 'Voo mágico no navio pirata sobre Londres iluminada.' },
+        { x: 28.0, y: 33.0, time: '09h40–10h15', name: 'Seven Dwarfs Mine Train', height: 'Miguel ✅ / Isabela ✅ (97cm)', wait: '~20–30 min', stroller: 'Estacionamento à direita, próximo ao Pooh.', tip: 'Montanha-russa suave dos Sete Anões com carrinhos que balançam.' },
+        { x: 24.5, y: 41.5, time: '10h20–11h10', name: 'Princess Fairytale Hall & Carrossel', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15–20 min', stroller: 'Estacionamento central da Fantasyland.', tip: 'Abraços e autógrafos reais da Isabela com Cinderela, Rapunzel, Tiana e Elena!' },
+        { x: 25.5, y: 29.0, time: '11h15–11h55', name: 'Enchanted Tales with Belle', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~20 min', stroller: 'Em frente à cabana do Maurice.', tip: '💎 Destaque Isabela: entra pelo espelho mágico, atua com a Bela e ganha marcador!' },
+        { x: 24.0, y: 40.5, time: '12h00–12h20', name: 'Mickey’s PhilharMagic (Cinema 4D)', height: 'Família Toda (Livre)', wait: '~10 min', stroller: 'Estacionamento em frente ao teatro.', tip: 'Cinema 4D refrescante e sentado no ar-condicionado com Aladdin, Coco e Frozen!' },
+        { x: 18.5, y: 43.0, time: '12h25–13h25', name: 'Almoço: Columbia Harbour House', height: 'Família Toda', wait: 'Mobile Order', stroller: 'Em frente ao restaurante na Liberty Square.', tip: 'Suba ao 2º andar super silencioso e climatizado!' },
+        { x: 11.5, y: 36.0, time: '13h30–14h05', name: 'Big Thunder Mountain (Renovada 2026!)', height: 'Miguel ✅ / Isabela ✅ (97cm)', wait: 'LL / ~25m', stroller: 'Stroller Parking próximo à entrada da mina.', tip: '💎 Novidade: reformada em 2026 e liberada para Isabela (1,19m) e Miguel (1,32m)!' },
+        { x: 11.5, y: 65.0, time: '14h10–14h45', name: 'Pirates of the Caribbean', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'LL / ~20m', stroller: 'Em frente à fachada de Adventureland.', tip: 'Clássico de barco com Jack Sparrow — os 4 juntos no ar-condicionado antes da Parada das 15h!' },
+        { x: 33.0, y: 28.5, time: '15h35–16h20', name: 'Pequena Sereia & Dumbo (Pós-Parada 15h)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10–15 min', stroller: 'Stroller Parking em Storybook Circus.', tip: 'No Dumbo, as crianças brincam no parquinho coberto climatizado.' },
+        { x: 33.5, y: 57.0, time: '16h25–17h15', name: 'Buzz Lightyear & PeopleMover', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15m / 0m', stroller: 'Em frente à loja Star Traders.', tip: 'Batalha de laser + descanso aéreo no PeopleMover sobre a Tomorrowland (sem Speedway!).' },
+        { x: 39.5, y: 36.0, time: '17h20–18h00', name: 'TRON Lightcycle / Run (Apenas Marcelo)', height: 'Apenas Marcelo (122cm)', wait: 'Fila / LL', stroller: 'Thalita e crianças tomam sorvete no Plaza Ice Cream.', tip: 'Regra mantida: atração mais intensa só o Marcelo!' },
+        { x: 23.0, y: 51.0, time: '19h45–20h45', name: 'Fogos Happily Ever After (20h00)', height: 'Família Toda', wait: 'Show 20h00', stroller: 'Crianças no BOB Duallie perto do jardim do Hub.', tip: 'Chegue 25 min antes para projeções no Castelo e fogos!' }
       ]
     },
     epic: {
       img: 'maps/epic_universe_flow.jpg',
       alt: 'Mapa Focado Epic Universe',
-      title: 'Rota dos Portais Epic Universe (Nintendo ➔ Berk ➔ Paris)',
+      title: 'Rota dos Portais Epic Universe (Nintendo ➔ Berk ➔ Paris ➔ Celestial)',
       steps: [
-        { x: 30.0, y: 68.0, time: '08h30–08h55', name: 'Portal Celestial Park', height: 'Família Toda', wait: 'Entrada', stroller: 'Passeio amplo pelo jardim central com fontes dançantes.', tip: 'Siga direto para a esquerda rumo ao portal do Super Nintendo World.' },
-        { x: 19.5, y: 60.5, time: '09h25–10h10', name: 'Mario Kart: Bowser’s Challenge', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~30 min', stroller: 'Stroller Parking na entrada principal do Reino dos Cogumelos.', tip: 'Corrida interativa com óculos de realidade aumentada dentro do Castelo do Bowser!' },
-        { x: 19.0, y: 54.5, time: '10h15–10h45', name: 'Yoshi’s Adventure', height: 'Miguel ✅ / Isabela ✅ (86cm)', wait: '~15–20 min', stroller: 'Mesmo estacionamento central da área Nintendo.', tip: '💎 Destaque Isabela: passeio aéreo colorido no casco do Yoshi com vista linda para fotos!' },
-        { x: 11.5, y: 58.5, time: '11h00–11h50', name: 'Donkey Kong: Mine-Cart Madness', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~30 min', stroller: 'Estacionamento de carrinhos à entrada da selva Donkey Kong.', tip: 'Montanha-russa do carrinho de mina que simula pular sobre trilhos quebrados!' },
-        { x: 19.0, y: 57.5, time: '12h10–13h30', name: 'Almoço no Toadstool Cafe', height: 'Família Toda', wait: 'Mobile Order', stroller: 'Deixar na entrada do restaurante.', tip: 'Peça hambúrgueres temáticos de cogumelo e sopas no pão com vista pelas janelas digitais.' },
-        { x: 42.0, y: 73.0, time: '13h55–14h40', name: 'Show: The Untrainable Dragon', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Show 35m', stroller: 'Stroller Parking externo à arena do teatro em Isle of Berk.', tip: '💎 Espetáculo Nível Broadway: dragões gigantes voam sobre a plateia no ar-condicionado!' },
-        { x: 43.0, y: 60.0, time: '14h50–16h20', name: 'Fyre Drill & Hiccup’s Wing Gliders', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~20 min', stroller: 'Estacionamento central de Berk ao lado dos barcos vikings.', tip: 'Batalha de alvos com canhões d’água nos barcos e voo suave com Banguela.' },
-        { x: 41.5, y: 21.0, time: '16h50–17h40', name: 'Ministério da Magia (Harry Potter)', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~25 min', stroller: 'Estacionamento na praça parisiense antes do metrô mágico.', tip: 'Viagem imersiva da Paris mágica até o julgamento da Dolores Umbridge em Londres!' },
-        { x: 39.0, y: 41.5, time: '17h50–18h40', name: 'Stardust Racers (Marcelo)', height: 'Marcelo ✅ / Crianças ❌ (122cm)', wait: 'Single Rider', stroller: 'Família descansa vendo as fontes luminosas de Celestial Park.', tip: 'Duelo de montanhas-russas duplas acelerando a 100 km/h sob as estrelas!' }
+        { x: 30.0, y: 68.0, time: '08h30–08h55', name: 'Portal Celestial Park', height: 'Família Toda', wait: 'Entrada', stroller: 'Passeio amplo pelo jardim central.', tip: 'Siga direto para a esquerda rumo ao Super Nintendo World.' },
+        { x: 19.5, y: 60.5, time: '09h05–10h05', name: 'Mario Kart: Bowser’s Challenge', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~30 min', stroller: 'Stroller Parking na entrada do Reino dos Cogumelos.', tip: 'Isabela (1,19m) entra com folga! Corrida com realidade aumentada.' },
+        { x: 19.0, y: 54.5, time: '10h10–10h45', name: 'Yoshi’s Adventure', height: 'Miguel ✅ / Isabela ✅ (87cm)', wait: '~15–20 min', stroller: 'Mesmo estacionamento da área Nintendo.', tip: '💎 Destaque Isabela: passeio aéreo colorido no casco do Yoshi!' },
+        { x: 11.5, y: 58.5, time: '10h55–11h50', name: 'Donkey Kong: Mine-Cart Madness', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~30 min', stroller: 'Entrada da selva Donkey Kong.', tip: 'Todos os 4 juntos na montanha-russa que simula pular sobre trilhos quebrados!' },
+        { x: 19.0, y: 57.5, time: '12h05–13h25', name: 'Almoço no Toadstool Cafe', height: 'Família Toda', wait: 'Mobile Order', stroller: 'Na entrada do restaurante.', tip: 'Hambúrgueres de cogumelo e sopas no pão com vista pelas janelas digitais.' },
+        { x: 42.0, y: 73.0, time: '13h45–14h40', name: 'Show: The Untrainable Dragon', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Show 35m', stroller: 'Externo à arena do teatro em Isle of Berk.', tip: '💎 Nível Broadway: dragões gigantes voam sobre a plateia no ar-condicionado!' },
+        { x: 43.0, y: 60.0, time: '14h50–16h20', name: 'Fyre Drill & Hiccup’s Wing Gliders', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~20 min', stroller: 'Ao lado dos barcos vikings.', tip: 'Todos os 4 juntos! (Dragon Racer’s Rally é 122cm e gira muito, não priorizar).' },
+        { x: 41.5, y: 21.0, time: '16h40–17h40', name: 'Ministério da Magia (Harry Potter)', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: '~25 min', stroller: 'Na praça parisiense.', tip: 'Todos os 4 juntos na aventura imersiva de Paris até Londres!' },
+        { x: 27.5, y: 52.0, time: '17h45–18h15', name: 'Constellation Carousel (Celestial Park)', height: 'Família Toda (Livre)', wait: '~10 min', stroller: 'Ao lado do carrossel.', tip: '💎 Carrossel cósmico iluminado lindíssimo para fotos em família ao entardecer!' },
+        { x: 39.0, y: 41.5, time: '18h20–19h15', name: 'Stardust Racers (Apenas Marcelo)', height: 'Apenas Marcelo (122cm)', wait: 'Single Rider', stroller: 'Família descansa vendo o show das fontes iluminadas.', tip: 'Regra mantida: montanha-russa dupla a 100 km/h só o Marcelo via Single Rider!' }
       ]
     },
     animalkingdom: {
       img: 'maps/animal_kingdom_flow.jpg',
       alt: 'Mapa Focado Animal Kingdom',
-      title: 'Rota Animal Kingdom (Safári ➔ Trem Rafiki ➔ Pandora)',
+      title: 'Rota Animal Kingdom (Safári ➔ Bluey & Desenho ➔ Zootopia ➔ Pandora)',
       steps: [
-        { x: 17.5, y: 66.0, time: '08h05–08h15', name: 'Wilderness Explorers (Entrada)', height: 'Família Toda (Gratuito)', wait: '2 min', stroller: 'Pegar no quiosque da ponte logo antes da Árvore da Vida.', tip: '💎 Missão Miguel (7a): livrinho oficial de escoteiro para colecionar adesivos pelo parque!' },
-        { x: 7.0, y: 15.0, time: '08h25–09h35', name: 'Kilimanjaro Safaris', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15 min', stroller: 'Stroller Parking dedicado à esquerda antes da fila do safári.', tip: 'Horário de ouro! De manhã cedo leões, girafas e elefantes estão super ativos na savana.' },
-        { x: 3.0, y: 40.0, time: '09h55–10h40', name: 'Festival of the Lion King', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Show 30m', stroller: 'Área de carrinhos ampla em frente ao teatro Harambe.', tip: 'Espetáculo acrobático e musical ao vivo sentado no ar-condicionado.' },
-        { x: 16.0, y: 9.0, time: '10h55–12h00', name: 'Rafiki’s Planet Watch & Desenho', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Trem', stroller: 'O BOB Duallie vai aberto/dobrado direto dentro do vagão do trem Wildlife Express!', tip: '💎 Aula oficial de desenho Disney (Animation Experience) + fazendinha de cabritos para Isabela!' },
-        { x: 18.5, y: 53.0, time: '12h15–13h15', name: 'Almoço: Flame Tree Barbecue', height: 'Família Toda', wait: 'Mobile Order', stroller: 'Deixar junto à entrada do pátio ao ar livre.', tip: 'Costelinhas defumadas, frango e mac & cheese nos gazebos arborizados à beira do lago.' },
-        { x: 17.0, y: 47.0, time: '13h30–14h35', name: 'The Boneyard & Fotos com Mickey', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10–15 min', stroller: 'Estacionamento em frente ao Adventurers Outpost.', tip: 'Fotos com Mickey e Minnie em trajes de explorador + escavação de fósseis para Miguel.' },
-        { x: 9.0, y: 85.0, time: '14h45–15h25', name: 'Pandora: Na’vi River Journey', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'LL / ~25m', stroller: 'Stroller Parking principal de Pandora perto da ponte de entrada.', tip: 'Barquinho calmo pela floresta fluorescente encantadora — Isabela e Thalita amam!' },
-        { x: 5.5, y: 81.0, time: '15h30–16h20', name: 'Avatar Flight of Passage (Marcelo)', height: 'Marcelo ✅ / Miguel ❓ (112cm)', wait: 'Single Pass', stroller: 'Família toma um Night Blossom refrescante no Pongu Pongu enquanto aguarda.', tip: 'Simulador 3D definitivo voando no Banshee sobre Pandora. Saída relax às 16h30 para piscina!' }
+        { x: 17.5, y: 66.0, time: '08h05–08h15', name: 'Wilderness Explorers (Entrada)', height: 'Família Toda (Gratuito)', wait: '2 min', stroller: 'Quiosque antes da Árvore da Vida.', tip: '💎 Missão Miguel: livrinho oficial de escoteiro com adesivos pelo parque!' },
+        { x: 7.0, y: 15.0, time: '08h25–09h35', name: 'Kilimanjaro Safaris', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15 min', stroller: 'À esquerda antes da fila.', tip: 'Horário de ouro com leões, girafas e elefantes ativos.' },
+        { x: 3.0, y: 40.0, time: '09h55–10h40', name: 'Festival of the Lion King', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Show 30m', stroller: 'Em frente ao teatro Harambe.', tip: 'Musical acrobático sentado no ar-condicionado.' },
+        { x: 16.0, y: 9.0, time: '10h55–12h10', name: 'Rafiki’s: Bluey & Bingo + Desenho', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Trem', stroller: 'BOB Duallie vai direto no trem Wildlife Express!', tip: '💎 NOVO Bluey & Bingo (Conservation Station) + Aula de Desenho Disney + fazendinha!' },
+        { x: 18.5, y: 53.0, time: '12h15–13h15', name: 'Almoço: Flame Tree Barbecue', height: 'Família Toda', wait: 'Mobile Order', stroller: 'Entrada do pátio arborizado.', tip: 'Costelinhas defumadas e frango à beira do lago.' },
+        { x: 17.0, y: 47.0, time: '13h30–14h30', name: 'NOVO! Zootopia 4D & Fotos Mickey/Minnie', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~15 min', stroller: 'Em frente à Árvore da Vida / Adventurers Outpost.', tip: '💎 Substitui o fechado Boneyard! Novo show Zootopia: Better Zoogether! na Árvore da Vida + fotos safári!' },
+        { x: 9.0, y: 85.0, time: '14h45–15h25', name: 'Pandora: Na’vi River Journey', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'LL / ~25m', stroller: 'Entrada de Pandora.', tip: 'Barquinho calmo pela floresta bioluminescente — Isabela e Thalita amam!' },
+        { x: 5.5, y: 81.0, time: '15h30–16h20', name: 'Avatar Flight of Passage (Apenas Marcelo)', height: 'Apenas Marcelo (112cm)', wait: 'Fila / LL', stroller: 'Família toma um Night Blossom no Pongu Pongu.', tip: 'Regra mantida: simulador intenso só o Marcelo. Saída relax às 16h30 para piscina!' }
       ]
     },
     epcot: {
       img: 'maps/epcot_park_flow.jpg',
       alt: 'Mapa Focado EPCOT',
-      title: 'Rota EPCOT (Esfera ➔ Nemo ➔ Países ➔ Show Luminous)',
+      title: 'Rota Horária EPCOT (Esfera ➔ Test Track ➔ Noruega ➔ Itália ➔ França)',
       steps: [
-        { x: 17.5, y: 86.0, time: '08h45–09h30', name: 'Spaceship Earth (A Grande Esfera)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10 min', stroller: 'Stroller Parking bem embaixo da esfera antes da rampa de entrada.', tip: 'Narração em português e desenho animado divertido no tablet criando o futuro da família!' },
-        { x: 24.5, y: 77.5, time: '09h40–10h50', name: 'The Seas with Nemo & Aquário', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10 min', stroller: 'Estacionamento junto aos corais na entrada do pavilhão The Seas.', tip: 'Carrinho concha + aquários gigantes com peixes-boi, golfinhos e tartarugas marinhas!' },
-        { x: 9.5, y: 86.0, time: '11h05–11h40', name: 'Guardians of the Galaxy (Marcelo)', height: 'Marcelo ✅ / Miguel ✅ (107cm)', wait: 'VQ / LL', stroller: 'Thalita e Isabela aguardam na área climatizada do Creations Shop ou Moana.', tip: 'Montanha-russa incrível que gira 360° ao som de rock anos 80!' },
-        { x: 21.0, y: 74.0, time: '11h45–12h20', name: 'Journey of Water (Moana)', height: 'Família Toda (Livre)', wait: 'Passeio', stroller: 'Você pode empurrar o BOB Duallie por todo o jardim interativo.', tip: 'Fontes e cortinas d’água que se abrem e dançam quando as crianças acenam com as mãos!' },
-        { x: 10.5, y: 10.0, time: '12h30–13h50', name: 'Almoço: Via Napoli (Itália)', height: 'Família Toda', wait: 'Reserva/Mesa', stroller: 'Estacionamento lateral na praça do pavilhão da Itália.', tip: 'Pizzas napolitanas gigantes assadas em fornos a lenha — perfeita para dividir em família!' },
-        { x: 17.5, y: 7.0, time: '14h05–14h40', name: 'DuckTales Adventure (App Países)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Sem fila', stroller: 'Passeio livre com o carrinho pelo México, Alemanha e Reino Unido.', tip: '💎 No app Play Disney Parks, as crianças apertam botões e fazem cenários reais se mexerem!' },
-        { x: 29.0, y: 14.0, time: '14h45–15h45', name: 'Remy’s Ratatouille Adventure', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'LL / ~30m', stroller: 'Stroller Parking grande antes do arco da rua de Paris.', tip: 'Carrinho sem trilhos correndo como ratinho pela cozinha 3D do chef Gusteau!' },
-        { x: 5.5, y: 44.5, time: '16h00–16h50', name: 'Frozen Ever After (Noruega)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'LL / ~35m', stroller: 'Estacionamento em frente à igreja de madeira da Noruega.', tip: 'Passeio de barco por Arendelle com Elsa, Anna e Olaf cantando Let It Go!' },
-        { x: 17.5, y: 27.5, time: '19h45–21h30', name: 'Show Noturno Luminous (21h00)', height: 'Família Toda', wait: 'Show 21h00', stroller: 'Estacione o carrinho na grade perto do Canadá/México com vista livre.', tip: 'Fogos, lasers e fontes coreografadas na lagoa central encerrando a volta ao mundo!' }
+        { x: 17.5, y: 86.0, time: '08h45–09h30', name: 'Spaceship Earth (A Grande Esfera)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10 min', stroller: 'Embaixo da esfera.', tip: 'Narração em português e desenho do futuro da família!' },
+        { x: 24.5, y: 77.5, time: '09h35–10h35', name: 'The Seas with Nemo, Aquário & Crush', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10 min', stroller: 'Entrada do pavilhão The Seas.', tip: 'Nemo + aquários gigantes + Turtle Talk with Crush ao vivo!' },
+        { x: 27.5, y: 84.5, time: '10h40–11h15', name: 'Soarin’ Around the World', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: 'LL / ~25m', stroller: 'Entrada do pavilhão The Land.', tip: 'Asa-delta sobrevoando cartões-postais do mundo com os 4 juntos!' },
+        { x: 9.5, y: 86.0, time: '11h20–12h10', name: 'Moana (Família) & Guardians (Apenas Marcelo)', height: 'Apenas Marcelo no Guardians (107cm)', wait: 'Fila Normal', stroller: 'Empurre o carrinho por todo o jardim da Moana.', tip: 'Sem Fila Virtual e sem Single Pass pago: Marcelo vai na fila normal enquanto família brinca com as águas da Moana!' },
+        { x: 10.0, y: 61.0, time: '12h15–12h50', name: 'Test Track 3.0 (Renovado — Família Toda!)', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: 'Single Rider / LL', stroller: 'Stroller Parking em frente ao pavilhão Test Track.', tip: '💎 Carros a 105 km/h na pista externa! Todos os 4 têm altura (ou Single Rider gratuito).' },
+        { x: 5.5, y: 44.5, time: '12h55–13h35', name: 'Noruega: Frozen Ever After (Sentido Horário!)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'LL / ~35m', stroller: 'Em frente à igreja de madeira da Noruega.', tip: '💎 Zero ziguezague! Entrando pela esquerda após o Test Track, fazemos a Noruega antes do almoço!' },
+        { x: 10.5, y: 10.0, time: '13h45–15h00', name: 'Itália: Almoço Via Napoli', height: 'Família Toda', wait: 'Reserva/Mesa', stroller: 'Praça da Itália.', tip: 'Pizzas napolitanas em forno a lenha para dividir em família!' },
+        { x: 17.5, y: 7.0, time: '15h05–15h45', name: 'DuckTales Adventure (Países no App)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Sem fila', stroller: 'Passeio livre rumo à França.', tip: '💎 No app Play Disney Parks, janelas e fontes se mexem nos cenários reais!' },
+        { x: 29.0, y: 14.0, time: '15h50–16h50', name: 'França: Remy’s Ratatouille Adventure', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'LL / ~30m', stroller: 'Antes do arco da rua de Paris.', tip: 'Carrinho 3D como ratinho na cozinha do Gusteau!' },
+        { x: 17.5, y: 27.5, time: '19h45–21h30', name: 'Festival Natal & Show Luminous (21h00)', height: 'Família Toda', wait: 'Show 21h00', stroller: 'Grade perto do Canadá/Reino Unido.', tip: 'Encerramento da volta completa ao lago com fogos e lasers!' }
       ]
     },
     hollywood: {
       img: 'maps/hollywood_studios_flow.jpg',
       alt: 'Mapa Focado Hollywood Studios',
-      title: 'Rota Hollywood Studios (Toy Story ➔ Batuu ➔ Fantasmic!)',
+      title: 'Rota Hollywood Studios (Toy Story ➔ Ariel/Mickey ➔ Batuu ➔ Fantasmic!)',
       steps: [
-        { x: 21.0, y: 22.0, time: '08h30–09h15', name: 'Slinky Dog Dash (Toy Story Land)', height: 'Miguel ✅ / Isabela ✅ (97cm)', wait: '~25 min', stroller: 'Stroller Parking amplo no corredor de entrada de Toy Story Land.', tip: 'Montanha-russa suave do cachorrinho de mola ao ar livre — ideal logo na abertura!' },
-        { x: 20.5, y: 28.0, time: '09h20–10h05', name: 'Toy Story Mania! (Competição 4D)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~20 min', stroller: 'Mesmo estacionamento de Toy Story Land.', tip: '💎 Competição 4D da família inteira atirando tortas e dardos virtuais — super divertido!' },
-        { x: 23.0, y: 61.0, time: '10h45–11h25', name: 'Disney Junior Play and Dance!', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Show 20m', stroller: 'Estacionamento em frente ao Animation Courtyard.', tip: '💎 Destaque Isabela: salão climatizado e acarpetado com Mickey, Doutora Brinquedos e bolhas!' },
-        { x: 8.5, y: 38.5, time: '11h40–12h20', name: 'Star Wars: Rise of the Resistance', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: 'LL / ~35m', stroller: 'Stroller Parking na entrada das cavernas de Batuu.', tip: 'A atração mais imersiva da história! Batalha real contra Kylo Ren e stormtroopers.' },
-        { x: 9.0, y: 11.0, time: '12h25–13h00', name: 'Millennium Falcon: Smugglers Run', height: 'Miguel ✅ / Isabela ✅ (97cm)', wait: '~20 min', stroller: 'Estacionamento logo abaixo da nave gigante em tamanho real.', tip: 'Peça ao funcionário para o Miguel ir como PILOTO na cabine da nave de Han Solo!' },
-        { x: 12.5, y: 58.0, time: '14h30–15h20', name: 'Frozen Sing-Along (Com Neve Real)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Show 30m', stroller: 'Estacionamento em Echo Lake em frente ao Hyperion Theater.', tip: 'Comédia musical deliciosa onde cai NEVE DE VERDADE do teto sobre a plateia no final!' },
-        { x: 17.5, y: 54.0, time: '15h40–16h25', name: 'Mickey & Minnie’s Runaway Railway', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~25 min', stroller: 'Stroller Parking em frente ao Teatro Chinês central.', tip: 'Você entra literalmente dentro de um desenho animado colorido e sem trilhos!' },
-        { x: 32.5, y: 92.0, time: '19h30–20h45', name: 'Espetáculo Fantasmic! (20h00)', height: 'Família Toda', wait: 'Anfiteatro', stroller: 'Estacionamento gigante de carrinhos na entrada da Sunset Boulevard.', tip: 'Chegue 30 min antes. Mickey Feiticeiro combate vilões com dragão, água, barcos e fogos!' }
+        { x: 21.0, y: 22.0, time: '08h30–09h15', name: 'Slinky Dog Dash (Toy Story Land)', height: 'Miguel ✅ / Isabela ✅ (97cm)', wait: '~25 min', stroller: 'Entrada de Toy Story Land.', tip: 'Montanha-russa do cão de mola ao ar livre logo na abertura!' },
+        { x: 20.5, y: 28.0, time: '09h20–10h20', name: 'Toy Story Mania! & Alien Saucers', height: 'Miguel ✅ / Isabela ✅ (Livre / 81cm)', wait: '~20 min', stroller: 'Mesmo estacionamento de Toy Story.', tip: '💎 Competição 4D da família inteira atirando tortas e dardos!' },
+        { x: 23.0, y: 61.0, time: '10h30–11h30', name: 'Disney Jr. Mickey Live! + A Pequena Sereia', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Shows', stroller: 'Em frente ao Animation Courtyard.', tip: '💎 Destaque Isabela: novo show musical da Pequena Sereia + festa com Mickey e bolhas!' },
+        { x: 8.5, y: 38.5, time: '11h40–12h20', name: 'Star Wars: Rise of the Resistance', height: 'Miguel ✅ / Isabela ✅ (102cm)', wait: 'LL / ~35m', stroller: 'Entrada de Batuu.', tip: 'Batalha imersiva contra Kylo Ren — com 1,19m a Isabela já tem altura!' },
+        { x: 9.0, y: 11.0, time: '12h25–13h00', name: 'Millennium Falcon (Mandalorian & Grogu)', height: 'Miguel ✅ / Isabela ✅ (97cm)', wait: '~20 min', stroller: 'Abaixo da nave gigante.', tip: 'Nova missão 2026 com Mandalorian & Grogu! Pedir para o Miguel ir como PILOTO!' },
+        { x: 12.5, y: 58.0, time: '14h25–15h20', name: 'Frozen Sing-Along (Com Neve Real)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Show 30m', stroller: 'Echo Lake em frente ao Hyperion.', tip: 'NEVE DE VERDADE caindo do teto sobre a plateia no refrão final!' },
+        { x: 17.5, y: 54.0, time: '15h35–16h30', name: 'Mickey & Minnie’s Runaway Railway', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~25 min', stroller: 'Em frente ao Teatro Chinês.', tip: 'Dentro de um desenho animado maluco sem trilhos!' },
+        { x: 34.5, y: 78.5, time: '16h45–17h30', name: 'Rock ’n’ Roller Coaster Muppets (Só Marcelo)', height: 'Apenas Marcelo (122cm)', wait: 'Single Rider Grátis', stroller: 'Thalita e crianças descansam na Sunset Blvd.', tip: '💎 Nova versão dos Muppets com edição de Natal! Single Rider gratuito para o Marcelo antes do Fantasmic!' },
+        { x: 32.5, y: 92.0, time: '19h20–20h45', name: 'Espetáculo Fantasmic! (20h00)', height: 'Família Toda', wait: 'Anfiteatro', stroller: 'Entrada da Sunset Boulevard.', tip: 'Chegue 35 min antes. Mickey Feiticeiro com dragão, barcos iluminados e fogos!' }
       ]
     },
     seaworld: {
       img: 'maps/seaworld_park_map_2026.jpg',
       alt: 'Mapa Focado SeaWorld Orlando',
-      title: 'Rota Leve SeaWorld (Vila Sésamo ➔ Golfinhos ➔ Tubarões ➔ Orcas)',
+      title: 'Rota Horária Anti-Ziguezague SeaWorld (Arraias ➔ Golfinhos ➔ Tubarões ➔ Vila Sésamo ➔ Orcas)',
       steps: [
-        { x: 47.0, y: 81.5, time: '09h00–09h15', name: 'Entrada do SeaWorld', height: 'Família Toda', wait: 'Catraca PDF', stroller: 'Leitura direta do código de barras do PDF na entrada.', tip: 'Sem pressa! Dia super leve baseado em shows sentados.' },
-        { x: 80.0, y: 31.0, time: '09h25–10h40', name: 'Sesame Street Land', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10 min', stroller: 'Você anda com o carrinho por toda a rua colorida da Vila Sésamo.', tip: 'Casinha do Come-Come, campainhas falantes, parada infantil e brinquedos suaves!' },
-        { x: 18.0, y: 61.5, time: '11h00–11h45', name: 'Show: Dolphin Adventures', height: 'Família Toda (Sentados)', wait: 'Estádio', stroller: 'Stroller Parking amplo no acesso ao Dolphin Stadium.', tip: 'Chegue 15 min antes para pegar sombra e ver os saltos acrobáticos dos golfinhos.' },
-        { x: 42.5, y: 34.0, time: '12h00–13h30', name: 'Almoço: Sharks Underwater Grill', height: 'Família Toda', wait: 'Mesa VIP', stroller: 'Estacionamento na entrada do Shark Encounter.', tip: 'Almoço inesquecível ao lado do aquário gigante onde tubarões nadam ao lado da mesa!' },
-        { x: 22.0, y: 81.0, time: '13h45–14h30', name: 'Stingray Lagoon (Tocar Arraias)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Sem fila', stroller: 'Piscinas baixas acessíveis bem perto do carrinho.', tip: '💎 Crianças tocam a pele aveludada das arraias mansas na piscina e podem alimentá-las!' },
-        { x: 65.5, y: 38.0, time: '15h00–15h45', name: 'Show: Orca Encounter', height: 'Família Toda (Sentados)', wait: 'Estádio', stroller: 'Estacionamento ao redor da entrada do Orca Stadium.', tip: 'Sente acima da linha azul (Soak Zone) para não molhar as crianças no vento de dezembro!' },
-        { x: 27.5, y: 45.0, time: '16h00–17h15', name: 'Antarctica (Pinguins) & Belugas', height: 'Família Toda (Livre)', wait: '~10 min', stroller: 'Estacionamento em frente à fachada gelada de Antártica.', tip: 'Centenas de pinguins reais nadando e caminhando bem na frente dos vidros.' },
-        { x: 53.0, y: 54.0, time: '17h45–19h00', name: 'Natal: Patinação & Fogos no Lago', height: 'Família Toda', wait: 'Show Natal', stroller: 'Vista limpa à beira do lago central.', tip: 'Show de patinação no gelo Winter Wonderland + fogos Holiday Reflections refletidos na água!' }
+        { x: 47.0, y: 81.5, time: '09h00–09h15', name: 'Entrada do SeaWorld', height: 'Família Toda', wait: 'Catraca PDF', stroller: 'Leitura direta do PDF.', tip: 'Vire à esquerda logo após a entrada para fazer o lago em uma única volta horária!' },
+        { x: 22.0, y: 81.0, time: '09h20–10h20', name: 'Stingray Lagoon (Tocar Arraias)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Sem fila', stroller: 'Piscinas baixas acessíveis.', tip: '💎 Crianças tocam e alimentam arraias mansas logo cedo sem tumulto!' },
+        { x: 18.0, y: 61.5, time: '10h40–11h45', name: 'Show: Dolphin Adventures (11h00)', height: 'Família Toda (Sentados)', wait: 'Estádio', stroller: 'Acesso ao Dolphin Stadium.', tip: 'Chegue 15 min antes para sombra e saltos acrobáticos dos golfinhos.' },
+        { x: 27.5, y: 45.0, time: '11h50–12h45', name: 'Antarctica (Pinguins) & Penguin Trek', height: 'Miguel ✅ / Isabela ✅ (107cm)', wait: '~20 min', stroller: 'Em frente à fachada gelada.', tip: '💎 NOVO: Montanha-russa familiar Penguin Trek (sem loopings!) que termina no habitat real dos pinguins!' },
+        { x: 42.5, y: 34.0, time: '12h50–14h00', name: 'Almoço: Sharks Underwater Grill', height: 'Família Toda', wait: 'Mesa VIP', stroller: 'Entrada do Shark Encounter.', tip: 'Almoço ao lado do aquário de tubarões! (Opcional: Mako 137cm só Marcelo na saída).' },
+        { x: 80.0, y: 31.0, time: '14h05–15h15', name: 'Sesame Street Land + Odyssey / SEAQuest', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10 min', stroller: 'Circulação pela rua da Vila Sésamo.', tip: 'Parada natalina da Vila Sésamo + simulador Expedition Odyssey / SEAQuest ali perto!' },
+        { x: 65.5, y: 38.0, time: '15h25–16h25', name: 'Orca Encounter & Show Natal Miracles', height: 'Família Toda (Sentados)', wait: 'Estádio', stroller: 'Ao redor do Orca Stadium.', tip: 'Sente acima da 10ª fileira (fora da Soak Zone) para não molhar no frio!' },
+        { x: 58.0, y: 62.0, time: '17h30–19h00', name: 'Bayside: Patinação no Gelo & Fogos', height: 'Família Toda', wait: 'Shows Natal', stroller: 'Vista limpa no Bayside Stadium.', tip: 'Winter Wonderland on Ice (17h45) + Fogos Holiday Reflections (18h45) pertinho da saída!' }
       ]
     },
     buschgardens: {
       img: 'maps/busch_gardens_park_map.jpg',
       alt: 'Mapa Focado Busch Gardens Tampa',
-      title: 'Rota Busch Gardens (Trem Safári ➔ Vila Sésamo ➔ Adrenalina)',
+      title: 'Rota Circular Busch Gardens (Trem Nairobi ➔ Wild Oasis/Phoenix ➔ Zambia ➔ Vila Sésamo)',
       steps: [
-        { x: 51.0, y: 91.0, time: '09h15–09h25', name: 'Entrada pelo Portal Marrocos', height: 'Família Toda', wait: 'Catraca PDF', stroller: 'Leitura direta do PDF na catraca; passeio plano na entrada.', tip: 'Chegando de SUV da I-4 (~1h15 de Orlando).' },
-        { x: 42.0, y: 58.5, time: '09h40–10h45', name: 'Serengeti Express Train (Safári)', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10 min', stroller: 'Estação Nairobi: é possível dobrar e levar o carrinho ou deixar na estação.', tip: '💎 Destaque: trem aberto que cruza a savana africana com girafas e zebras bem perto!' },
-        { x: 11.5, y: 74.0, time: '11h00–12h20', name: 'Sesame Street Safari of Fun', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10 min', stroller: 'Circulação super fácil por toda a área infantil.', tip: 'Montanha-russa infantil Air Grover e parquinho colorido para Miguel e Isabela.' },
-        { x: 18.0, y: 48.0, time: '12h30–13h40', name: 'Almoço: Zambia Smokehouse', height: 'Família Toda', wait: 'Balcão', stroller: 'Mesinhas externas espaçosas logo ao lado do restaurante.', tip: 'Costelas defumadas e frango com vista para a queda da montanha-russa SheiKra!' },
-        { x: 38.0, y: 66.0, time: '13h45–15h15', name: 'Animal Care Center & Cangurus', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: 'Sem fila', stroller: 'Acesso plano em Nairobi e Walkabout Way.', tip: 'Veterinários reais tratando animais através de vitrines + caminhada perto dos cangurus.' },
-        { x: 28.5, y: 74.0, time: '15h25–16h00', name: 'Iron Gwazi (Marcelo)', height: 'Marcelo ✅ / Crianças ❌ (122cm)', wait: 'Single / Rápida', stroller: 'Thalita e crianças descansam no jardim de Marrocos tomando sorvete.', tip: 'A montanha-russa híbrida mais alta e veloz da América do Norte (91° de queda!).' },
-        { x: 17.5, y: 56.0, time: '16h05–16h45', name: 'SheiKra (Marcelo) & Retorno 17h', height: 'Marcelo ✅ / Crianças ❌ (137cm)', wait: 'Single / Rápida', stroller: 'Reencontro em Stanleyville para saída tranquila antes da noite.', tip: 'Queda vertical de 60m a 90 graus! Às 17h00 embarque no SUV para as crianças dormirem no trajeto.' }
+        { x: 51.0, y: 91.0, time: '09h15–09h25', name: 'Entrada Portal Marrocos', height: 'Família Toda', wait: 'Catraca PDF', stroller: 'Leitura direta do PDF.', tip: 'Sair de Orlando às 07h45 (SkyRide está fechado em dez/2026).' },
+        { x: 42.0, y: 58.5, time: '09h35–10h45', name: 'Nairobi: Serengeti Train & Animal Care', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10 min', stroller: 'Estação Nairobi (saída principal em dez/2026).', tip: '💎 Trem aberto entre girafas e zebras + hospital veterinário com vitrines transparentes!' },
+        { x: 36.5, y: 31.5, time: '10h55–12h15', name: 'Wild Oasis & Phoenix Rising (Família)', height: 'Miguel ✅ / Isabela ✅ (97cm / 107cm)', wait: '~15–20 min', stroller: 'Entrada de Pantopia / Wild Oasis.', tip: '💎 NOVIDADES 2026: Floresta Wild Oasis (Treetop Drop) + montanha-russa suspensa Phoenix Rising (sem loopings, os 4 juntos!)!' },
+        { x: 18.0, y: 48.0, time: '12h25–13h45', name: 'Almoço Zambia Smokehouse & SheiKra (Marcelo)', height: 'Família Almoço / SheiKra Só Marcelo (137cm)', wait: 'Single / Rápida', stroller: 'Mesinhas externas espaçosas.', tip: 'Costelas defumadas com vista para a queda de 60m da SheiKra (só o Marcelo!).' },
+        { x: 11.5, y: 74.0, time: '13h50–15h05', name: 'Sesame Street Safari & Cangurus', height: 'Miguel ✅ / Isabela ✅ (Livre)', wait: '~10 min', stroller: 'Circulação plana na área infantil e Bird Gardens.', tip: 'Elmo’s Christmas Wish, Air Grover e caminhada perto dos cangurus.' },
+        { x: 61.5, y: 72.5, time: '15h15–15h55', name: 'Cobra’s Curse (Egito — Família Toda)', height: 'Miguel ✅ / Isabela ✅ (107cm)', wait: '~20 min', stroller: 'Em frente ao templo egípcio.', tip: '💎 Carrinho giratório divertido com os 4 juntos bem perto do caminho de saída!' },
+        { x: 28.5, y: 74.0, time: '16h00–16h45', name: 'Iron Gwazi (Apenas Marcelo) & Retorno 17h', height: 'Apenas Marcelo (122cm)', wait: 'Single / Rápida', stroller: 'Thalita e crianças tomam sorvete no jardim de Marrocos.', tip: 'Queda de 91° só para o Marcelo! Às 17h00 saída no SUV antes da noite.' }
+      ]
+    },
+    disneysprings_day1: {
+      img: 'maps/disney_springs_flow.jpg',
+      alt: 'Mapa Disney Springs Dia 1 (West Side)',
+      title: '🟦 Dia 1 (Dom 20/12): West Side & The Landing ➔ Dazzling Nights',
+      steps: [
+        { x: 11.5, y: 69.5, time: '14h00–14h15', name: 'Estacionamento Orange Garage (Grátis)', height: 'Família Toda', wait: 'Grátis', stroller: 'Elevador direto para a entrada do West Side.', tip: 'Melhor garagem para começar o Dia 1 sem cruzar o complexo inteiro!' },
+        { x: 10.5, y: 55.0, time: '14h20–15h05', name: 'M&M’s Store (#6) & Star Wars Outpost (#17)', height: 'Família Toda', wait: 'Passeio', stroller: 'Calçadão largo e plano.', tip: 'Parede gigante de M&M’s coloridos e loja de Star Wars.' },
+        { x: 24.0, y: 66.5, time: '15h10–15h45', name: 'Coca-Cola Store Rooftop (#62)', height: 'Família Toda', wait: 'Passeio', stroller: 'Subir de elevador com o carrinho até o terraço!', tip: 'Vista panorâmica do Disney Springs e bandeja com refrigerantes de vários países.' },
+        { x: 21.5, y: 40.5, time: '15h50–16h25', name: 'Balão Aerophile (#22) & Lago', height: 'Família Toda', wait: 'Passeio', stroller: 'Píer amplo à beira do lago.', tip: 'Fotos incríveis com o balão gigante sobre o Lake Buena Vista.' },
+        { x: 30.5, y: 34.0, time: '16h30–17h45', name: 'The BOATHOUSE & Amphicars (#43/#44)', height: 'Família Toda', wait: 'Passeio/Lanche', stroller: 'Deck externo na água.', tip: '💎 O Miguel vai pirar vendo os Amphicars (carros clássicos que entram na água e viram barco!). Às 18h sair rumo ao Dazzling Nights (18h30)!' }
+      ]
+    },
+    disneysprings_day2: {
+      img: 'maps/disney_springs_flow.jpg',
+      alt: 'Mapa Disney Springs Dia 2 (Marketplace & Natal)',
+      title: '🟩 Dia 2 (Qua 30/12): Marketplace, Natal & Despedida',
+      steps: [
+        { x: 42.5, y: 61.5, time: '10h30–10h45', name: 'Estacionamento Lime Garage (Grátis)', height: 'Família Toda', wait: 'Grátis', stroller: 'Escada rolante/elevador sai no meio do Town Center.', tip: 'Melhor garagem para o lado das lojas Disney, LEGO e T-REX!' },
+        { x: 45.5, y: 40.5, time: '10h50–11h45', name: 'World of Disney (#115) & Mapa das Árvores', height: 'Família Toda', wait: 'Compras', stroller: 'Corredores largos dentro da maior loja Disney do mundo.', tip: 'Pegue o mapa gratuito do Christmas Tree Stroll para as crianças colecionarem adesivos!' },
+        { x: 39.0, y: 39.0, time: '11h50–13h30', name: 'LEGO Store (#112) & Almoço T-REX Cafe (#110)', height: 'Família Toda', wait: 'Almoço', stroller: 'Estacionamento na porta do T-REX.', tip: 'Dragão gigante de LEGO na água + almoço cercado de dinossauros animatrônicos!' },
+        { x: 42.5, y: 50.5, time: '13h35–14h15', name: 'The Polite Pig (#86) / Gideon’s Bakehouse (#35)', height: 'Família Toda', wait: 'Lanche/IPA', stroller: 'Acesso fácil na saída da Lime Garage.', tip: 'Brisket defumado e cervejas artesanais para o Marcelo, ou cookies lendários da Gideon’s!' },
+        { x: 48.0, y: 34.5, time: '14h20–14h55', name: 'Ghirardelli Chocolate Shop (#119)', height: 'Família Toda', wait: 'Sobremesa', stroller: 'Praça aberta de frente para o lago.', tip: 'Sundaes e chocolate quente premiados para adoçar a tarde.' },
+        { x: 45.5, y: 17.0, time: '15h00–16h00', name: 'Days of Christmas (#136) & Carrossel (#135)', height: 'Família Toda', wait: 'Passeio', stroller: 'Final do calçadão do Marketplace.', tip: 'Loja de Natal o ano todo + carrossel infantil + completar o mapa das árvores de Natal!' }
       ]
     }
   };
 
   const activeMapIndex = {};
   let currentUniversalMap = 'universal_studios';
+  let currentDisneySpringsMap = 'disneysprings_day1';
 
   function switchUniversalSubMap(subKey) {
     currentUniversalMap = subKey;
     renderFocusedMap('universal', 0);
   }
 
+  function switchDisneySpringsSubMap(subKey) {
+    currentDisneySpringsMap = subKey;
+    renderFocusedMap('disneysprings', 0);
+  }
+
   function renderFocusedMap(parkId, stepIdx) {
     let effectiveKey = parkId;
     let isUniversal = false;
+    let isDisneySprings = false;
     if (parkId === 'universal') {
       isUniversal = true;
       effectiveKey = currentUniversalMap;
+    } else if (parkId === 'disneysprings') {
+      isDisneySprings = true;
+      effectiveKey = currentDisneySpringsMap;
     }
 
     const data = PARK_FLOW_MAPS[effectiveKey];
@@ -6406,9 +6543,9 @@
 
     const isHidden = container.getAttribute('data-pins-hidden') === 'true';
 
-    let universalSwitcherHtml = '';
+    let switcherHtml = '';
     if (isUniversal) {
-      universalSwitcherHtml = `
+      switcherHtml = `
         <div class="univ-map-switcher">
           <button class="univ-switch-btn ${currentUniversalMap === 'universal_studios' ? 'active' : ''}"
                   onclick="switchUniversalSubMap('universal_studios')">
@@ -6420,10 +6557,23 @@
           </button>
         </div>
       `;
+    } else if (isDisneySprings) {
+      switcherHtml = `
+        <div class="univ-map-switcher">
+          <button class="univ-switch-btn ${currentDisneySpringsMap === 'disneysprings_day1' ? 'active' : ''}"
+                  onclick="switchDisneySpringsSubMap('disneysprings_day1')">
+            🟦 Dia 1 (20/12): West Side &amp; Orange Garage
+          </button>
+          <button class="univ-switch-btn ${currentDisneySpringsMap === 'disneysprings_day2' ? 'active' : ''}"
+                  onclick="switchDisneySpringsSubMap('disneysprings_day2')">
+            🟩 Dia 2 (30/12): Marketplace &amp; Lime Garage
+          </button>
+        </div>
+      `;
     }
 
     container.innerHTML = `
-      ${universalSwitcherHtml}
+      ${switcherHtml}
       <div class="focused-map-topbar">
         <div class="focused-map-title">📍 ${data.title}</div>
         <button class="map-toggle-btn" onclick="toggleMapPins('${parkId}')">
@@ -6434,8 +6584,8 @@
         <div class="focused-map-stage ${isHidden ? 'pins-hidden' : ''}">
           <img src="${data.img}" alt="${data.alt}" loading="lazy">
           <svg class="focused-map-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
-            <polyline points="${pointsStr}" fill="none" stroke="rgba(15, 23, 42, 0.85)" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" />
-            <polyline points="${pointsStr}" fill="none" stroke="#38bdf8" stroke-width="0.55" stroke-dasharray="1.6 1.2" stroke-linecap="round" stroke-linejoin="round" />
+            <polyline points="${pointsStr}" fill="none" stroke="rgba(15, 23, 42, 0.75)" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" />
+            <polyline points="${pointsStr}" fill="none" stroke="#38bdf8" stroke-width="0.35" stroke-dasharray="1.4 1.1" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
           <div class="focused-map-pins">${pinsHtml}</div>
         </div>
@@ -6473,12 +6623,12 @@
     if (!container) return;
     const currentlyHidden = container.getAttribute('data-pins-hidden') === 'true';
     container.setAttribute('data-pins-hidden', (!currentlyHidden).toString());
-    let effectiveKey = parkId === 'universal' ? currentUniversalMap : parkId;
+    let effectiveKey = parkId === 'universal' ? currentUniversalMap : (parkId === 'disneysprings' ? currentDisneySpringsMap : parkId);
     renderFocusedMap(parkId, activeMapIndex[effectiveKey] || 0);
   }
 
   function initAllFocusedMaps() {
-    ['universal', 'magickingdom', 'epic', 'animalkingdom', 'epcot', 'hollywood', 'seaworld', 'buschgardens'].forEach(parkId => {
+    ['universal', 'magickingdom', 'epic', 'animalkingdom', 'epcot', 'hollywood', 'seaworld', 'buschgardens', 'disneysprings'].forEach(parkId => {
       renderFocusedMap(parkId, 0);
     });
   }
