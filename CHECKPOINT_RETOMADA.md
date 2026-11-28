@@ -12,7 +12,6 @@
 - [x] **Financeiro Consolidado:** Saldo Chase líquido de **US$ 13.624,27** (restam **US$ 8.005,20 livres** pós-hotel e sobrevivência).
 
 ## 2. O que NÃO ESTÁ PRONTO (Pendências a Fazer com Calma)
-- [ ] **Ingresso Dazzling Nights (20/12 às 18h30):** Comprar antecipado no site oficial do Harry P. Leu Gardens com horário marcado.
 - [ ] **Universal Orlando App:** Adicionar os 4 ingressos na Wallet do app oficial *The Official Universal Orlando Resort App*.
 - [ ] **SeaWorld & Busch Gardens:** Salvar os PDFs no celular e imprimir 1 via de segurança.
 - [ ] **Restaurantes Disney (ADR):** Avaliar se querem reservar alguma refeição com personagens ou *Via Napoli* / *T-REX Cafe* / *The BOATHOUSE*.
@@ -29,7 +28,7 @@
 - **17/12 (Qui) [08h30–19h30]:** Epic Universe (Nintendo World 4x, Toadstool, Untrainable Dragon, Wing Gliders 4x, Ministério 4x, Constellation Carousel, Stardust Marcelo).
 - **18/12 (Sex):** Winter Garden Village (Ross/Nike/Target) + Plant Street Market (Crooked Can) + Character Warehouse.
 - **19/12 (Sáb) [08h00–16h30]:** Animal Kingdom (Wilderness Explorers, Safári, Lion King, Rafiki: Bluey & Bingo + Desenho, Flame Tree, NOVO Zootopia 4D + Mickey, Pandora Na'vi 4x / Flight Marcelo).
-- **20/12 (Dom):** Piscina ➔ Disney Springs Dia 1 (14h Orange Garage, M&M's, Coca-Cola, Aerophile, BOATHOUSE Amphicars) ➔ Dazzling Nights Leu Gardens (18h30–20h45).
+- **20/12 (Dom):** Piscina ➔ Disney Springs Dia 1 (14h Orange Garage, M&M's, Coca-Cola, Aerophile, BOATHOUSE Amphicars) ➔ Luzes, Música ao vivo & Neve Grátis no Springs (18h00–20h30).
 - **21/12 (Seg) [08h30–21h30]:** EPCOT Horário (Spaceship Earth, Nemo/Crush, Soarin' 4x, Moana + Guardians Marcelo fila normal, Test Track 3.0 4x, Noruega Frozen ➔ Itália Via Napoli ➔ DuckTales ➔ França Remy ➔ Luminous 21h).
 - **22/12 (Ter) [08h15–21h00]:** Hollywood Studios (Toy Story Land, Disney Jr. + NOVO Pequena Sereia, Rise + Falcon Mandalorian, Woody's, Frozen neve, Runaway Railway, Rock 'n' Roller Muppets Marcelo Single, Fantasmic! 20h).
 - **23/12 (Qua):** Winter Park Scenic Boat Tour + Disney Skyliner grátis ➔ Art of Animation (Relâmpago McQueen) ➔ BoardWalk.

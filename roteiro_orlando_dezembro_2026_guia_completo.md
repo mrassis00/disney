@@ -746,10 +746,10 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 * **19/12 (Sáb) — 🎡 PARQUE 4: Disney’s Animal Kingdom (`08h00–16h30`):**
   * *Wilderness Explorers* (escoteiro para Miguel) ➔ *Kilimanjaro Safaris* ➔ *Festival of the Lion King* ➔ *Rafiki’s Planet Watch*: **NOVO *Bluey & Bingo*** + *The Animation Experience* (desenho oficial Disney) + fazendinha.
   * Almoço *Flame Tree BBQ* ➔ **NOVO *Zootopia: Better Zoogether!*** (Árvore da Vida, substitui o fechado *The Boneyard*) + fotos Mickey/Minnie ➔ *Pandora* (*Na’vi River* com os 4 + *Flight of Passage* só Marcelo). Saída às `16h30` para piscina!
-* **20/12 (Dom) — ✨ DESCANSO 3: Disney Springs (Dia 1) + *Dazzling Nights*:**
+* **20/12 (Dom) — ✨ DESCANSO 3: Disney Springs (Dia 1 — Tarde & Noite Natalina Grátis):**
   * `09h30–12h30`: Manhã livre na piscina + descanso (ou *Ulta/Sephora*).
   * `14h00–17h45`: **Disney Springs — Parte 1 (Orange Garage, West Side):** *M&M’s Store*, *Star Wars Outpost*, *Coca-Cola Rooftop*, balão *Aerophile* e **The BOATHOUSE** para ver os carros-barco **Amphicars** na água!
-  * `18h30–20h45`: **Dazzling Nights no Harry P. Leu Gardens** — floresta iluminada de Natal com boneco de neve de 15m, túnel de luzes e neve caindo! *(Ingresso antecipado com hora marcada).*
+  * `18h00–20h30`: **Noite Mágica Gratuita no próprio Disney Springs:** Música ao vivo ao ar livre, luzes natalinas sobre o lago e neve artificial caindo no Town Center (sem comprar ingresso extra!).
 * **21/12 (Seg) — 🎡 PARQUE 5: Disney’s EPCOT (`08h30–21h30` — Sentido Horário Anti-Ziguezague):**
   * *Spaceship Earth* ➔ *The Seas/Nemo* & *Crush* ➔ *Soarin’* (`102 cm` — os 4 ✅) ➔ *Moana* (família) + *Guardians Cosmic Rewind* (só Marcelo fila normal, sem Fila Virtual/Single Pass pago) ➔ **Test Track 3.0** (`102 cm` — os 4 ✅ via Single Rider/LL).
   * **Países em sentido horário:** **Noruega** (*Frozen Ever After*) ➔ **Itália** (Almoço *Via Napoli*) ➔ *DuckTales* no celular ➔ **França** (*Remy’s Ratatouille*) ➔ **Luminous (21h00)**.
