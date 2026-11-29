@@ -14,7 +14,7 @@
 ## 2. O que NÃO ESTÁ PRONTO (Pendências a Fazer com Calma)
 - [ ] **Universal Orlando App:** Adicionar os 4 ingressos na Wallet do app oficial *The Official Universal Orlando Resort App*.
 - [ ] **SeaWorld & Busch Gardens:** Salvar os PDFs no celular e imprimir 1 via de segurança.
-- [ ] **Restaurantes Disney (ADR):** Avaliar se querem reservar alguma refeição com personagens ou *Via Napoli* / *T-REX Cafe* / *The BOATHOUSE*.
+- [x] **Restaurantes Confirmados:** 🦈 **Sharks Underwater Grill** (`27/12 às 12h15`, #`E31TX2`) e 🦕 **T-REX Cafe** (`30/12 às 12h15`, #`356332604425`). *(Via Napoli 21/12 mantido opcional sem reserva)*.
 - [ ] **Apps de Economia EUA:** Baixar `TextNow`, `Upside`, `AccuWeather MinuteCast`, `Flipp` e `Bounce`.
 - [ ] **13/12/2026 às 07h00:** Agendar Lightning Lane Multi Pass do Magic Kingdom (16/12).
 - [ ] **Despacho do Booster:** Separar o assento de elevação do Miguel para despacho gratuito no voo.
