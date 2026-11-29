@@ -918,6 +918,48 @@
       box-shadow: 0 0 10px rgba(56, 189, 248, 0.25);
     }
 
+
+    /* Roteiro Sugerido Dia a Dia (tab-diario) */
+    .diario-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 4px 14px 4px;
+      margin-bottom: 14px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .diario-pill {
+      flex: 0 0 auto;
+      background: rgba(30, 41, 59, 0.85);
+      border: 1.5px solid rgba(148, 163, 184, 0.28);
+      border-radius: 12px;
+      padding: 8px 12px;
+      color: #cbd5e1;
+      cursor: pointer;
+      text-align: center;
+      min-width: 78px;
+      transition: all 0.2s;
+    }
+    .diario-pill:hover {
+      border-color: #fbbf24;
+    }
+    .diario-pill.active {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      border-color: #fde68a;
+      color: #0f172a;
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+    }
+    .diario-pill .dp-date {
+      font-size: 0.85rem;
+      font-weight: 800;
+      display: block;
+    }
+    .diario-pill .dp-sub {
+      font-size: 0.68rem;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+
     /* Focused Interactive Map Layer */
     .focused-map-box {
       margin: 16px 0 24px 0;
@@ -1235,7 +1277,7 @@
         <div class="finance-metrics">
           <div class="metric-box">
             <div class="metric-label">Saldo Real em Conta Chase</div>
-            <div class="metric-value val-neutral">$13.624,27</div>
+            <div class="metric-value val-neutral">$13.319,34</div>
             <div style="font-size: 0.7rem; color: var(--text-muted); margin-top: 2px;">Dólar Puro (0% IOF / Débito)</div>
           </div>
           <div class="metric-box">
@@ -1250,12 +1292,29 @@
           </div>
           <div class="metric-box">
             <div class="metric-label">Total 100% Livre para Gastar</div>
-            <div class="metric-value val-positive">$8.005,20</div>
-            <div style="font-size: 0.7rem; color: var(--text-muted); margin-top: 2px;">Saldo livre no Chase pós-hotel (~$421,32/dia livre)</div>
+            <div class="metric-value val-positive">$7.700,27</div>
+            <div style="font-size: 0.7rem; color: var(--text-muted); margin-top: 2px;">Saldo livre no Chase pós-hotel (~$405,27/dia livre)</div>
           </div>
         </div>
       </div>
 
+
+      
+      <!-- Botão Principal: Roteiro Sugerido Dia a Dia -->
+      <div class="glass-card" style="border-left: 5px solid var(--accent-gold); background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(15, 23, 42, 0.92)); cursor: pointer; margin-bottom: 22px;" onclick="navigateTo('tab-diario')">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+          <div style="flex: 1; min-width: 220px;">
+            <span class="tag tag-gold" style="font-weight: 800;">🗓️ GUIA DE BOLSO COMPLETO • 20 DIAS</span>
+            <h2 style="font-size: 1.28rem; font-weight: 800; color: #fff; margin: 6px 0 4px 0;">📅 Roteiro Sugerido Dia a Dia (12 a 31/Dez)</h2>
+            <div style="font-size: 0.84rem; color: var(--text-muted); line-height: 1.45;">
+              Selecione qualquer dia da viagem (parques, compras, Natal ou passeios) e siga o passo a passo exato com horários, endereços GPS, reservas e dicas sem precisar pensar.
+            </div>
+          </div>
+          <button style="background: var(--accent-gold); color: #0f172a; font-weight: 800; padding: 10px 18px; border-radius: 10px; border: none; cursor: pointer; font-size: 0.9rem; white-space: nowrap;">
+            Abrir Dia a Dia ➔
+          </button>
+        </div>
+      </div>
 
       <!-- Grid dos 8 Parques (NO TOPO DO APP) -->
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
@@ -1707,6 +1766,26 @@
                 • 👟 <strong>Palmilha RFUNGUANGO Blue Upgraded (Miguel • 32 BR):</strong> Entregue em 12/Nov. Tamanho exato <code>7.66 - 8.26 IN</code> (1-2 Big Kid • 195-210 mm).<br>
                 • 👟 <strong>Palmilha RFUNGUANGO Pink Rainbow (Isabela • 29 BR):</strong> Entregue em 13/Nov. Tamanho exato <code>6.9 - 7.5 IN</code> (10.5-13 Toddler • 175-190 mm).<br>
                 • <em>Nota: Vitaminas desconsideradas do planejamento da viagem; pulseiras dispensadas (a palmilha garante 100% do rastreamento oculto).</em>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="check-card completed" data-phase="fase1" id="card-c-electronics">
+          <div class="check-header">
+            <div class="custom-checkbox checked" onclick="toggleTask('c-electronics')"></div>
+            <div class="check-main">
+              <div class="check-title" onclick="toggleTask('c-electronics')">🔋🎧 Eletrônicos de Voo &amp; Parques Comprados (2x Anker Zolo 20K + 2x JBL Junior 320)</div>
+              <div class="check-desc">2x Anker Zolo 20.000mAh 30W (Lightning + USB-C) — US$ 99,76 (Pedido #111-2662219-5722633, entrega terça p/ Edina) + 2x Fones JBL Junior 320 P2 p/ avião (#111-6112381-6444256 e #111-3650791-0933062).</div>
+              <div class="check-actions">
+                <span class="tag tag-green">✅ Comprado (Amazon.com)</span>
+                <span class="tag tag-gold">✈️ Levar Power Banks na Cabine!</span>
+                <button class="btn-detail" onclick="toggleDetails('det-c-electronics')">Ver Pedidos &amp; Regras ▾</button>
+              </div>
+              <div id="det-c-electronics" class="check-details-body">
+                • 🔋 <strong>2x Anker Zolo Power Bank 20.000mAh 30W (B0CZ9JKK2Z):</strong> Pedido <code>#111-2662219-5722633</code> (28/Nov/2026 • US$ 99,76 • entrega terça para Edina Do Nascimento Silva). Cabos Lightning MFi + USB-C embutidos (1 para Marcelo, 1 para Thalita).<br>
+                • ✈️ <strong>Regra FAA / ANAC Obrigatória:</strong> Cada unidade tem ~74 Wh (abaixo dos 100 Wh). Levar <strong>1 em cada mochila de mão na cabine</strong> — NUNCA despachar na mala!<br>
+                • 🎧 <strong>2x Fones Infantis JBL Junior 320 (Roxo e Azul • 3.5mm P2):</strong> Pedidos <code>#111-6112381-6444256</code> e <code>#111-3650791-0933062</code> (US$ 20,73) para as telas dos assentos do avião!
               </div>
             </div>
           </div>
@@ -2730,7 +2809,7 @@
         <div class="finance-metrics" style="margin-top: 16px;">
           <div class="metric-box">
             <div class="metric-label">Saldo Real em Conta Chase</div>
-            <div class="metric-value val-neutral">$13.624,27</div>
+            <div class="metric-value val-neutral">$13.319,34</div>
             <div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 2px;">Dólar Puro (0% IOF / Débito)</div>
           </div>
           <div class="metric-box">
@@ -2745,8 +2824,8 @@
           </div>
           <div class="metric-box">
             <div class="metric-label">Total 100% Livre para Gastar</div>
-            <div class="metric-value val-positive">$8.005,20</div>
-            <div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 2px;">Saldo livre no Chase pós-hotel (~$421,32/dia livre compras/outlets)</div>
+            <div class="metric-value val-positive">$7.700,27</div>
+            <div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 2px;">Saldo livre no Chase pós-hotel (~$405,27/dia livre compras/outlets)</div>
           </div>
         </div>
       </div>
@@ -2828,7 +2907,7 @@
               <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
                 <td style="padding: 10px; font-weight: 700;">🛍️ Compras & Livre</td>
                 <td style="padding: 10px;">Outlets, Apple, Brinquedos, Reserva Livre Líquida Chase</td>
-                <td style="padding: 10px;">US$ 8.005,20</td>
+                <td style="padding: 10px;">US$ 7.700,27</td>
                 <td style="padding: 10px;"><span class="tag tag-green" style="font-weight: 700;">100% Livre Líquido no Chase</span></td>
               </tr>
             </tbody>
@@ -6042,6 +6121,26 @@
       </div>
     </div>
 
+    <!-- ========================================== -->
+    <!-- ABA ROTEIRO SUGERIDO DIA A DIA (20 DIAS)   -->
+    <!-- ========================================== -->
+    <div id="tab-diario" class="tab-view">
+      <button class="back-btn" onclick="navigateTo('tab-dashboard')">⬅️ Voltar para Home</button>
+
+      <div class="glass-card" style="border-left: 5px solid var(--accent-gold); margin-bottom: 14px;">
+        <span class="tag tag-gold" style="font-weight: 800;">PASSO A PASSO DIÁRIO • SÓ SEGUIR</span>
+        <h2 style="font-size: 1.4rem; font-weight: 800; color: #fff; margin-top: 6px;">📅 Roteiro Sugerido Dia a Dia (12 a 31/12)</h2>
+        <div style="font-size: 0.83rem; color: var(--text-muted); margin-top: 4px;">
+          Toque em qualquer data abaixo para ver exatamente o que fazer, horários, endereços GPS, reservas e dicas do dia.
+        </div>
+      </div>
+
+      <div class="diario-strip" id="diario-day-strip"></div>
+      <div id="diario-day-view"></div>
+    </div>
+
+
+
 
 
   </main>
@@ -6635,6 +6734,329 @@
     });
   }
 
+  
+  // =========================================================================
+  // ROTEIRO SUGERIDO DIA A DIA (20 DIAS COMPLETOS — PARQUES + DIAS LIVRES)
+  // =========================================================================
+  const DAILY_ITINERARY = [
+    {
+      date: '12/12', day: 'Sáb', icon: '✈️', type: 'Chegada', badgeClass: 'tag-blue',
+      title: 'Pouso em Tampa, SUV Avis & Carrinho no Hotel',
+      summary: 'Dia de chegada tranquila. Retirar o Chevrolet Traverse SUV em TPA e ir direto descansar no Homewood Suites.',
+      parkTab: null,
+      items: [
+        { time: '20h30', title: 'Pouso em Tampa (TPA) & Retirada do SUV Avis', desc: 'Seguir para o balcão/estacionamento da Avis (Voucher X4X9T9M). Conferir se o booster do Miguel está instalado ou no porta-malas e ativar eSIMs.' },
+        { time: '21h30', title: 'Viagem até Orlando pela I-4 East (~1h15)', desc: 'GPS: Homewood Suites by Hilton I-Drive Convention Center (8745 International Dr, Orlando, FL 32819). Estacionamento grátis!' },
+        { time: '22h45', title: 'Check-in & Retirar Carrinho BOB Duallie (#6638)', desc: 'Pegar o carrinho duplo Lin Rentals no Bell Stand/recepção (entregue entre 10h e 20h). Dormir e recuperar energia!' }
+      ]
+    },
+    {
+      date: '13/12', day: 'Dom', icon: '🎂', type: 'Aniversário', badgeClass: 'tag-gold',
+      title: 'Aniversário Papai Marcelo + Mercado & Hard Rock Cafe',
+      summary: 'Dia leve de adaptação sem parque, compras de sobrevivência no Walmart e jantar comemorativo no CityWalk.',
+      parkTab: null,
+      items: [
+        { time: '07h00', title: '⏰ ALARME: Agendar Lightning Lane do Magic Kingdom!', desc: 'Abrir o app My Disney Experience exatamente às 07h00 e agendar o Multi Pass para o dia 16/12 (sem pagar Single Pass!).' },
+        { time: '08h30', title: 'Café da Manhã Incluso & Piscina Aquecida', desc: 'Aproveitar o café buffet gratuito do Homewood Suites e deixar as crianças curtirem a piscina sem pressa.' },
+        { time: '11h00', title: 'Compras Base no Walmart Turkey Lake + Dollar Tree', desc: 'GPS: 8990 Turkey Lake Rd (8 min do hotel). Comprar fardo de água (~$4), frutas, snacks para os parques, capas de chuva e camisetas Disney econômicas.' },
+        { time: '14h00', title: 'Retorno ao Hotel, Descanso & Arrumação das Mochilas', desc: 'Carregar 100% os 2 Power Banks Anker (e pegar encomendas/fones JBL com a Edina quando aplicável).' },
+        { time: '18h30', title: 'Saída para o Universal CityWalk (Estacionamento Grátis!)', desc: 'Após as 18h00 o estacionamento do CityWalk é 100% gratuito. Caminhar até o Hard Rock Cafe.' },
+        { time: '19h00', title: '🎸 Jantar de Aniversário no Hard Rock Cafe (#1713319)', desc: 'Mesa reservada para 4 pessoas! Hambúrgueres, costelas e celebração em família.' }
+      ]
+    },
+    {
+      date: '14/12', day: 'Seg', icon: '🎢', type: 'Parque 1', badgeClass: 'tag-green',
+      title: 'Universal Studios + Islands of Adventure (2-em-1)',
+      summary: 'Segunda vazia (4/10). Manhã no Studios (Minions, Transformers, Gabby, Gringotts) ➔ Trem ➔ Tarde no Islands (Blue, Seuss, Spider-Man).',
+      parkTab: 'tab-universal',
+      items: [
+        { time: '08h15', title: 'Chegada pelo CityWalk ➔ Universal Studios Florida', desc: 'Usar ingressos no app oficial da Universal. Levar 1 Power Bank Anker no carrinho BOB.' },
+        { time: '08h35', title: 'Minion Mayhem ➔ Transformers 3D (Os 4 juntos)', desc: 'Ambas exigem 102 cm — Miguel (1,32 m) e Isabela (1,19 m) entram tranquilos!' },
+        { time: '09h55', title: 'DreamWorks Land: Casa da Gabby + Trolls + Shrek/Burro', desc: 'Encontro com a Gabby para Isabela, montanha-russa infantil Trolls e fotos com Shrek e Burro falante.' },
+        { time: '10h45', title: 'Animal Actors on Location! ➔ E.T. Adventure', desc: 'Show sentado na sombra com bichinhos treinados e voo clássico de bicicleta do E.T.' },
+        { time: '11h30', title: 'Beco Diagonal: Escape from Gringotts (Os 4 juntos!)', desc: 'Com 1,19 m, Isabela já entra no Gringotts (107 cm)! Sem parada de Butterbeer para ganhar tempo. (Mummy opcional só Marcelo Single Rider).' },
+        { time: '12h20', title: 'Trem Hogwarts Express ➔ Almoço no Três Vassouras', desc: 'Cruzar sentado no ar-condicionado até Hogsmeade (Islands) e almoçar costelinhas e frango defumado.' },
+        { time: '13h55', title: 'Hippogriff (4x) + Hagrid’s (Só Marcelo Single) + Raptor Blue', desc: 'Foto cara a cara com a Velociraptor Blue em Jurassic Park e VelociCoaster só para o Marcelo via Single Rider.' },
+        { time: '15h45', title: 'Seuss Landing ➔ Spider-Man 3D (4x) ➔ Hulk (Só Marcelo)', desc: 'Trenzinho aéreo e Cat in the Hat para descansar, simulador do Homem-Aranha e Hulk no Single Rider.' },
+        { time: '18h45', title: 'Jantar no The Toothsome Chocolate Emporium (CityWalk)', desc: 'Fábrica de chocolate steampunk com carnes, massas e milkshakes gigantes com fatias de bolo!' }
+      ]
+    },
+    {
+      date: '15/12', day: 'Ter', icon: '🎄', type: 'Natal Grátis', badgeClass: 'tag-gold',
+      title: 'Descanso + Lake Eola & Natal Gratuito no Dr. Phillips Center',
+      summary: 'Manhã livre na piscina pós-Universal. Tarde de pedalinho de cisne e noite mágica gratuita com neve e filmes de Natal.',
+      parkTab: null,
+      items: [
+        { time: '09h30', title: 'Acordar Sem Despertador + Piscina no Hotel', desc: 'Recuperação física completa das crianças após a maratona da Universal.' },
+        { time: '15h00', title: 'Lake Eola Park (Downtown Orlando)', desc: 'GPS: 512 E Washington St. Passeio nos famosos pedalinhos em formato de cisne no lago + parquinho infantil.' },
+        { time: '17h30', title: '❄️ Frontyard Holiday Festival (Dr. Phillips Center)', desc: 'A 3 min a pé (445 S Magnolia Ave). Entrada GRATUITA com neve artificial toda noite, filmes de Natal no telão, música e fogueiras!' }
+      ]
+    },
+    {
+      date: '16/12', day: 'Qua', icon: '🏰', type: 'Parque 2', badgeClass: 'tag-green',
+      title: 'Disney’s Magic Kingdom (Dia Regular Sem Festa!)',
+      summary: 'Princesas, Bela, Sete Anões, Big Thunder renovada, Pirates, Parada às 15h, PeopleMover, TRON (Marcelo) e Happily Ever After às 20h.',
+      parkTab: 'tab-magickingdom',
+      items: [
+        { time: '08h15', title: 'Chegada ao TTC ➔ Monorail/Ferry até o Castelo', desc: 'Main Street e fotos clássicas diante do Castelo da Cinderela antes do sol forte.' },
+        { time: '09h05', title: 'Fantasyland: Peter Pan ➔ Sete Anões ➔ Princesas', desc: 'Fazer Peter Pan, Seven Dwarfs Mine Train (97 cm — os 4!) e Princess Fairytale Hall (Cinderela/Rapunzel).' },
+        { time: '11h15', title: 'Enchanted Tales with Belle ➔ Mickey’s PhilharMagic', desc: 'Isabela atua com a Bela de verdade! Depois cinema 4D refrescante no ar-condicionado.' },
+        { time: '12h25', title: 'Almoço: Columbia Harbour House (2º Andar Calmo)', desc: 'Pedir pelo celular (Mobile Order) e subir para o salão silencioso climatizado.' },
+        { time: '13h30', title: 'Big Thunder Mountain (Renovada!) + Pirates of the Caribbean', desc: 'Com 97 cm, os 4 vão na Big Thunder renovada + clássico barco dos piratas com Jack Sparrow!' },
+        { time: '15h00', title: '👑 Festival of Fantasy Parade (Main Street)', desc: 'Parada oficial com princesas e o dragão de Malévola cuspindo fogo real!' },
+        { time: '15h35', title: 'Pequena Sereia + Dumbo ➔ Buzz Lightyear + PeopleMover', desc: 'Parquinho coberto no Dumbo, laser contra o Zurg e descanso aéreo no trenzinho PeopleMover.' },
+        { time: '17h20', title: 'TRON Lightcycle / Run (Só Marcelo) + Sorvete', desc: 'Marcelo vai no TRON (Single Pass/LL se quiser) enquanto família toma sorvete no Plaza Ice Cream.' },
+        { time: '19h45', title: '🎆 Fogos Happily Ever After (20h00)', desc: 'Projeções no Castelo e queima de fogos emocionante encerrando o dia!' }
+      ]
+    },
+    {
+      date: '17/12', day: 'Qui', icon: '🪐', type: 'Parque 3', badgeClass: 'tag-green',
+      title: 'Universal Epic Universe (Super Nintendo & Dragões)',
+      summary: 'Quinta tranquila (5/10). Super Nintendo World com os 4 juntos, show The Untrainable Dragon e fontes luminosas.',
+      parkTab: 'tab-epic',
+      items: [
+        { time: '08h30', title: 'Portal Celestial Park ➔ Super Nintendo World', desc: 'Ir direto para a área do Mario ao abrir o parque.' },
+        { time: '09h05', title: 'Mario Kart (4x) ➔ Yoshi’s Adventure (4x) ➔ Donkey Kong (4x)', desc: 'Com 1,19 m, Isabela entra em tudo no Mundo Nintendo! Almoço temático no Toadstool Cafe (12h05).' },
+        { time: '13h45', title: '🐉 Isle of Berk: Show The Untrainable Dragon + Wing Gliders', desc: 'Espetáculo nível Broadway com dragões voando sobre a plateia + Fyre Drill + Hiccup’s Wing Gliders (os 4!).' },
+        { time: '16h40', title: 'Ministério da Magia (Harry Potter Paris) — Os 4 juntos', desc: 'Aventura imersiva (102 cm) + show Le Cirque Arcanus.' },
+        { time: '17h45', title: 'Constellation Carousel (4x) + Stardust Racers (Só Marcelo)', desc: 'Fotos lindas no carrossel iluminado + montanha-russa dupla só para Marcelo (Single Rider) + show das fontes.' }
+      ]
+    },
+    {
+      date: '18/12', day: 'Sex', icon: '🛍️', type: 'Compras', badgeClass: 'tag-blue',
+      title: 'Compras Sem Tumulto em Winter Garden + Plant Street',
+      summary: 'Fuga das outlets turísticas! Lojas organizadas dos moradores americanos + cervejaria artesanal e parquinho.',
+      parkTab: null,
+      items: [
+        { time: '09h30', title: 'Winter Garden Village (Compras Tranquilas)', desc: 'GPS: 3251 Daniels Rd, Winter Garden (~20 min do hotel). Ross, Marshalls, Target, Nike Factory, Best Buy e Carter’s sem filas de turistas!' },
+        { time: '13h15', title: 'Almoço no Plant Street Market (Centro Histórico)', desc: 'GPS: 426 W Plant St. Mercado gastronômico charmoso com cervejaria Crooked Can Brewing Co. (IPA para Marcelo) e parquinho para as crianças.' },
+        { time: '16h00', title: 'Parada Rápida: Disney’s Character Warehouse', desc: '4951 International Dr (perto do hotel). Ponta de estoque oficial da Disney com lembrancinhas até 75% off!' }
+      ]
+    },
+    {
+      date: '19/12', day: 'Sáb', icon: '🌳', type: 'Parque 4', badgeClass: 'tag-green',
+      title: 'Disney’s Animal Kingdom (Dia Calmo + Saída 16h30)',
+      summary: 'Safári matinal, livrinho escoteiro do Miguel, Bluey & Bingo + aula de desenho, NOVO Zootopia 4D e Pandora.',
+      parkTab: 'tab-animalkingdom',
+      items: [
+        { time: '08h05', title: 'Retirar Livrinho Wilderness Explorers (Entrada)', desc: 'Missão gratuita de escoteiro do filme Up para o Miguel colecionar adesivos pelo parque.' },
+        { time: '08h25', title: 'Kilimanjaro Safaris ➔ Festival of the Lion King', desc: 'Animais super ativos no frescor da manhã + musical acrobático no ar-condicionado.' },
+        { time: '10h55', title: 'Trem Rafiki’s Planet Watch: Bluey & Bingo + Desenho', desc: 'NOVO encontro com Bluey e Bingo + aula oficial de desenho Disney (Animation Experience) + fazendinha!' },
+        { time: '12h15', title: 'Almoço: Flame Tree Barbecue (Costelinhas no Lago)', desc: 'Gazebos arborizados com vista para o lago e Árvore da Vida.' },
+        { time: '13h30', title: 'NOVO Zootopia: Better Zoogether! + Mickey & Minnie', desc: 'Novo show 4D na Árvore da Vida (substituiu Vida de Inseto/Boneyard) + fotos em trajes de safári!' },
+        { time: '14h45', title: 'Pandora: Na’vi River (4x) + Flight of Passage (Só Marcelo)', desc: 'Barquinho bioluminescente em família + simulador Banshee para Marcelo. Saída às 16h30 para piscina!' }
+      ]
+    },
+    {
+      date: '20/12', day: 'Dom', icon: '✨', type: 'Fuga Dom.', badgeClass: 'tag-gold',
+      title: 'Piscina + Disney Springs (Dia 1) & Noite Natalina Grátis',
+      summary: 'Domingo sem parques lotados! Manhã relax, tarde no West Side (carros-barco Amphicars!) e noite iluminada com neve.',
+      parkTab: 'tab-disneysprings',
+      items: [
+        { time: '09h30', title: 'Manhã Livre na Piscina Aquecida (ou Ulta/Sephora)', desc: 'Descanso tranquilo no hotel sem despertador.' },
+        { time: '14h00', title: 'Disney Springs Dia 1 — Estacionar na Orange Garage (Grátis)', desc: 'M&M’s Store, Star Wars Galactic Outpost, subir no terraço da Coca-Cola Store Rooftop e ver o balão Aerophile.' },
+        { time: '16h30', title: '🚗🌊 The BOATHOUSE & Carros-Barco Amphicars', desc: 'Ir ao deck na água assistir os carros antigos conversíveis descendo a rampa e navegando no lago!' },
+        { time: '18h00', title: '❄️ Noite Mágica Gratuita no Disney Springs', desc: 'Luzes natalinas nos lagos, música ao vivo ao ar livre e neve artificial caindo na área do Town Center!' }
+      ]
+    },
+    {
+      date: '21/12', day: 'Seg', icon: '🌐', type: 'Parque 5', badgeClass: 'tag-green',
+      title: 'Disney’s EPCOT (Volta Horária Anti-Ziguezague)',
+      summary: 'Esfera, Nemo, Soarin’, Moana, Test Track 3.0 (os 4!), Noruega ➔ Itália ➔ DuckTales ➔ França ➔ Show Luminous às 21h.',
+      parkTab: 'tab-epcot',
+      items: [
+        { time: '08h45', title: 'Spaceship Earth ➔ The Seas (Nemo, Aquário & Crush)', desc: 'Passeio na esfera em português + aquários gigantes com golfinhos e peixes-boi.' },
+        { time: '10h40', title: 'Soarin’ Around the World (Os 4 juntos!)', desc: 'Voo de asa-delta sobrevoando cartões-postais do mundo (102 cm — Isabela 1,19 m ✅).' },
+        { time: '11h20', title: 'Águas da Moana (Família) + Cosmic Rewind (Só Marcelo)', desc: 'Marcelo vai na fila normal (sem Fila Virtual/Single Pass pago) enquanto família brinca no jardim da Moana.' },
+        { time: '12h15', title: '🏎️ Test Track 3.0 (Renovado — Os 4 juntos!)', desc: 'Carros a 105 km/h na pista externa (102 cm — Single Rider grátis ou LL Multi Pass).' },
+        { time: '12h55', title: 'Volta Horária nos Países: Noruega (Frozen) ➔ Almoço Itália', desc: 'Entrando pela esquerda: Frozen Ever After na Noruega antes de almoçar pizza/massas na Itália (sem reserva fixa).' },
+        { time: '15h05', title: 'DuckTales Adventure no Celular ➔ França (Ratatouille)', desc: 'Missões secretas nos países pelo app Play Disney + carrinho 3D do Remy na cozinha.' },
+        { time: '19h45', title: '🎆 Festival Natal & Show Luminous (21h00)', desc: 'Comidinhas natalinas e encerramento mágico com fogos e lasers na lagoa central!' }
+      ]
+    },
+    {
+      date: '22/12', day: 'Ter', icon: '🎬', type: 'Parque 6', badgeClass: 'tag-green',
+      title: 'Disney’s Hollywood Studios (Sem Festa Privada)',
+      summary: 'Toy Story Land, Disney Jr. + NOVO Pequena Sereia, Star Wars, Frozen neve real, Muppets Coaster (Marcelo) e Fantasmic!.',
+      parkTab: 'tab-hollywood',
+      items: [
+        { time: '08h30', title: 'Toy Story Land: Slinky Dog + Toy Story Mania 4D + Aliens', desc: 'Competição 4D da família inteira e montanha-russa do cão de mola.' },
+        { time: '10h30', title: 'Disney Jr. Mickey Clubhouse Live! + A Pequena Sereia', desc: 'Festa com bolhas de sabão + NOVO musical reimaginado da Pequena Sereia para Isabela!' },
+        { time: '11h40', title: 'Star Wars: Rise of the Resistance + Millennium Falcon', desc: 'Os 4 juntos (102 cm)! Nova missão 2026 com Mandalorian & Grogu — pedir para Miguel ir de piloto!' },
+        { time: '13h05', title: 'Almoço Woody’s Lunch Box / Docking Bay 7', desc: 'Sanduíches quentes de queijo, brisket e batatinhas.' },
+        { time: '14h25', title: '❄️ Frozen Sing-Along (Neve Real) ➔ Runaway Railway', desc: 'Neve caindo do teto sobre toda a plateia + carrinho no desenho animado do Teatro Chinês.' },
+        { time: '16h45', title: '🎸 Rock ’n’ Roller Coaster Muppets (Só Marcelo Single Rider)', desc: 'Edição especial de Natal dos Muppets! Single Rider gratuito enquanto família descansa.' },
+        { time: '19h20', title: '🌊 Espetáculo Fantasmic! (20h00)', desc: 'Chegar 35 min antes no anfiteatro aquático — Mickey Feiticeiro com dragão, barcos iluminados e fogos!' }
+      ]
+    },
+    {
+      date: '23/12', day: 'Qua', icon: '🚡', type: 'Passeio', badgeClass: 'tag-blue',
+      title: 'Charme de Winter Park + Skyliner (McQueen) & BoardWalk',
+      summary: 'Passeio de barco pelos canais arborizados + teleférico gratuito da Disney até as estátuas gigantes de Carros!',
+      parkTab: null,
+      items: [
+        { time: '09h30', title: 'Winter Park: Park Avenue & Scenic Boat Tour', desc: 'GPS: 312 E Morse Blvd. Passeio de barco de 1h pelos canais com mansões e tartarugas (saídas às 10h/11h) + almoço na Park Ave.' },
+        { time: '15h30', title: 'Teleférico Disney Skyliner ➔ Art of Animation (McQueen!)', desc: 'Estacionar grátis no BoardWalk/Springs e pegar o teleférico gratuito! Saltar no Art of Animation para Miguel tirar fotos com Relâmpago McQueen e Mate em tamanho real!' },
+        { time: '17h30', title: 'Entardecer no Disney’s BoardWalk', desc: 'Caminhada charmosíssima à beira do lago com pizza ou sorvete e artistas de rua.' }
+      ]
+    },
+    {
+      date: '24/12', day: 'Qui', icon: '🎄', type: 'Véspera Natal', badgeClass: 'tag-gold',
+      title: 'Véspera de Natal: Resorts Disney & Ceia na Suíte',
+      summary: 'Manhã de piscina, tour gratuito pelas casas gigantes de biscoito de Natal nos resorts de luxo e ceia especial em família.',
+      parkTab: null,
+      items: [
+        { time: '09h30', title: 'Manhã Relax & Piscina Aquecida no Hotel', desc: 'Curtição tranquila e preparativos da ceia.' },
+        { time: '14h00', title: 'Tour Gratuito de Monorail: Gingerbread Houses', desc: 'Ver a casa gigante de biscoito de gengibre em tamanho real no Grand Floridian Resort e decoração no Contemporary.' },
+        { time: '18h30', title: '🎄 Ceia de Natal na Suíte & Troca de Presentes', desc: 'Noite especial e acolhedora em família na cozinha equipada do Homewood Suites.' }
+      ]
+    },
+    {
+      date: '25/12', day: 'Sex', icon: '🎅', type: 'Natal', badgeClass: 'tag-gold',
+      title: 'Dia de Natal Mágico em Celebration (Neve Artificial)',
+      summary: 'Longe das filas impossíveis de Natal nos parques! Manhã abrindo presentes e tarde mágica na cidade planejada pela Disney.',
+      parkTab: null,
+      items: [
+        { time: '10h00', title: 'Manhã de Natal em Família & Almoço Especial', desc: 'Abrir presentes com as crianças e almoçar sem pressa.' },
+        { time: '16h00', title: '❄️ Celebration Town Center (Now Snowing)', desc: 'GPS: 610 Sycamore St, Celebration. Caminhada à beira do lago, carruagens, trenzinho e neve artificial caindo na rua principal!' }
+      ]
+    },
+    {
+      date: '26/12', day: 'Sáb', icon: '🛍️', type: 'Boxing Day', badgeClass: 'tag-blue',
+      title: 'Saldões Pós-Natal no Florida Mall + Crayola Experience',
+      summary: 'Compras de pós-Natal no ar-condicionado + almoço especial + centro criativo da Crayola para as crianças.',
+      parkTab: null,
+      items: [
+        { time: '10h00', title: 'The Florida Mall (Saldões Boxing Day)', desc: 'GPS: 8001 S Orange Blossom Trail. Descontos pós-Natal na Macy’s, Zara, Apple, Carter’s e M&M’s.' },
+        { time: '13h45', title: 'Almoço no The Cheesecake Factory + Crayola Experience', desc: 'Cheesecakes icônicos + 26 estações interativas para Miguel e Isabela criarem seus próprios gizes de cera!' }
+      ]
+    },
+    {
+      date: '27/12', day: 'Dom', icon: '🐬', type: 'Parque 7', badgeClass: 'tag-green',
+      title: 'SeaWorld Orlando (Volta Horária + Sharks Grill #E31TX2)',
+      summary: 'Estádios sentados sem fila no pico de Natal! Arraias, Golfinhos, Penguin Trek (4x), Almoço c/ Tubarões, Vila Sésamo e Orcas.',
+      parkTab: 'tab-seaworld',
+      items: [
+        { time: '09h00', title: 'Entrada (PDF no celular + 1 via impressa) ➔ Stingray Lagoon', desc: 'Virar logo à esquerda para tocar e alimentar arraias mansas sem fila.' },
+        { time: '10h40', title: 'Dolphin Adventures (Show 11h00) ➔ Antarctica & Penguin Trek', desc: 'Golfinhos no estádio sombreado + montanha-russa familiar Penguin Trek (107 cm — os 4!).' },
+        { time: '12h15', title: '🦈 Almoço VIP Sharks Underwater Grill (#E31TX2)', desc: 'RESERVA CONFIRMADA! Chegar às 12h05 pedindo mesa colada no vidro dos tubarões! (Mako opcional só Marcelo depois).' },
+        { time: '14h05', title: 'Sesame Street Land (+ Parade) & Expedition Odyssey', desc: 'Bairro da Vila Sésamo + simulador ártico ao lado.' },
+        { time: '15h25', title: 'Orca Encounter (Show/Miracles) ➔ Gelo & Fogos no Bayside', desc: 'Sentar acima da 10ª fileira (fora da área molhada) + patinação no gelo (17h45) + fogos natalinos (18h45).' }
+      ]
+    },
+    {
+      date: '28/12', day: 'Seg', icon: '🏁', type: 'Flexível', badgeClass: 'tag-blue',
+      title: 'Dia Flexível: Daytona Speedway (NASCAR) OU Piscina',
+      summary: 'Decidir na hora conforme a energia das crianças: bate-volta de 1h10 até Daytona Beach ou dia 100% relax.',
+      parkTab: null,
+      items: [
+        { time: '09h00', title: 'Opção A: Bate-Volta Daytona International Speedway & Pier', desc: 'Tour na pista inclinada oficial da NASCAR (para Miguel e Marcelo!) + almoço no píer de madeira sobre o Atlântico (~1h10 pela I-4 East).' },
+        { time: '10h00', title: 'Opção B: Piscina Aquecida + Descanso Pré-Tampa', desc: 'Ficar curtindo o hotel e recuperar energia para a viagem até Tampa no dia seguinte.' }
+      ]
+    },
+    {
+      date: '29/12', day: 'Ter', icon: '🦒', type: 'Parque 8', badgeClass: 'tag-green',
+      title: 'Busch Gardens Tampa Bay (Volta Circular até 17h)',
+      summary: 'Trem aberto no meio das girafas, Wild Oasis, Phoenix Rising (4x), Vila Sésamo, Cobra’s Curse (4x) e Gwazi/SheiKra (Marcelo).',
+      parkTab: 'tab-buschgardens',
+      items: [
+        { time: '07h45', title: 'Saída de Orlando pela I-4 West (~1h15 de SUV)', desc: 'Chegar cedo na abertura (09h15) pelo Portal de Marrocos. (SkyRide fechado em dez/2026).' },
+        { time: '09h35', title: 'Nairobi: Serengeti Express Train + Animal Care Center', desc: 'Trem aberto cruzando a savana com girafas e zebras + hospital veterinário real!' },
+        { time: '10h55', title: 'NOVO Wild Oasis (97 cm) + Phoenix Rising (107 cm — Os 4!)', desc: 'Floresta tropical com Treetop Drop + montanha-russa suspensa familiar sem loopings!' },
+        { time: '12h25', title: 'Almoço Zambia Smokehouse + SheiKra (Só Marcelo)', desc: 'Costelas defumadas com vista para a queda vertical de 60m da SheiKra (137 cm — só Marcelo).' },
+        { time: '13h50', title: 'Sesame Street Safari of Fun + Habitat dos Cangurus', desc: 'Brinquedos infantis, Air Grover e caminhada perto dos cangurus.' },
+        { time: '15h15', title: 'Cobra’s Curse (107 cm — Os 4!) + Iron Gwazi (Só Marcelo)', desc: 'Carrinho giratório egípcio em família + Iron Gwazi (91° só Marcelo). Às 17h00 retorno seguro a Orlando!' }
+      ]
+    },
+    {
+      date: '30/12', day: 'Qua', icon: '🦕', type: 'Springs 2', badgeClass: 'tag-gold',
+      title: 'Disney Springs (Dia 2) + T-REX (#356332604425) & Malas',
+      summary: 'Lado Marketplace (Lime Garage): World of Disney, LEGO, Almoço T-REX confirmado, Ghirardelli, árvores de Natal e malas!',
+      parkTab: 'tab-disneysprings',
+      items: [
+        { time: '10h30', title: 'Disney Springs Dia 2 — Estacionar na Lime Garage (Grátis)', desc: 'Passeio na World of Disney e pegar o mapa gratuito do Christmas Tree Stroll + LEGO Store (dragão gigante na água).' },
+        { time: '12h15', title: '🦕 Almoço no T-REX Cafe (#356332604425)', desc: 'RESERVA CONFIRMADA MDE para 4 visitantes! Almoço cercado de dinossauros animatrônicos.' },
+        { time: '13h45', title: 'The Polite Pig / Ghirardelli / Days of Christmas', desc: 'Sorvete/chocolate quente na Ghirardelli, loja de Natal e completar o mapa de adesivos das árvores!' },
+        { time: '16h30', title: 'Arrumação & Pesagem das Malas (23 kg)', desc: 'Separar Power Banks Anker na mochila de mão (FAA/ANAC) e preparar tudo para o check-out!' }
+      ]
+    },
+    {
+      date: '31/12', day: 'Qui', icon: '✈️', type: 'Retorno', badgeClass: 'tag-blue',
+      title: 'Devolução Carrinho (07h) ➔ Check-out ➔ Voo de Volta',
+      summary: 'Despedida organizada de Orlando: deixar BOB Duallie às 07h na recepção, devolver SUV e embarcar com tranquilidade.',
+      parkTab: null,
+      items: [
+        { time: '07h00', title: '👶 Deixar Carrinho BOB Duallie no Bell Stand/Recepção', desc: 'OBRIGATÓRIO (Lin Rentals #6638): nunca deixar no quarto para evitar taxa de $25! Motorista busca a partir das 07h.' },
+        { time: '11h00', title: 'Check-out Homewood Suites & Almoço Leve', desc: 'Conferir passaportes, compras e bolsas de mão com os 2 Power Banks.' },
+        { time: '15h30', title: 'Devolução do SUV na Avis (Aeroporto) ➔ Sala VIP', desc: 'Despacho das malas, raio-x e descanso na Sala VIP antes do embarque.' },
+        { time: '18h45', title: '✈️ Embarque Voo Delta DL 1742 rumo ao Brasil!', desc: 'Crianças com fones JBL Junior 320 para assistir filmes no voo de volta. Boa viagem!' }
+      ]
+    }
+  ];
+
+  let currentDailyIdx = 0;
+
+  function renderDailyGuide(idx) {
+    if (idx === undefined) idx = 0;
+    if (idx < 0) idx = 0;
+    if (idx >= DAILY_ITINERARY.length) idx = DAILY_ITINERARY.length - 1;
+    currentDailyIdx = idx;
+
+    const strip = document.getElementById('diario-day-strip');
+    const view = document.getElementById('diario-day-view');
+    if (!strip || !view) return;
+
+    strip.innerHTML = DAILY_ITINERARY.map((d, i) => `
+      <button class="diario-pill ${i === idx ? 'active' : ''}" onclick="renderDailyGuide(${i})">
+        <span class="dp-date">${d.icon} ${d.date}</span>
+        <span class="dp-sub">${d.day} • ${d.type}</span>
+      </button>
+    `).join('');
+
+    const day = DAILY_ITINERARY[idx];
+
+    const parkBtnHtml = day.parkTab ? `
+      <button onclick="navigateTo('${day.parkTab}')" style="margin-top: 10px; background: rgba(56, 189, 248, 0.16); border: 1px solid rgba(56, 189, 248, 0.45); color: #38bdf8; border-radius: 8px; padding: 8px 14px; font-size: 0.82rem; font-weight: 700; cursor: pointer;">
+        🗺️ Abrir Mapa Interativo &amp; Guia Completo deste Dia ➔
+      </button>
+    ` : '';
+
+    const stepsHtml = day.items.map((item, sIdx) => `
+      <div class="timeline-step">
+        <div class="step-time-col">
+          <div class="step-time">${item.time}</div>
+        </div>
+        <div class="step-dot"></div>
+        <div class="step-card">
+          <div class="step-header">
+            <span class="step-name">${sIdx + 1}. ${item.title}</span>
+          </div>
+          <div class="step-details">${item.desc}</div>
+        </div>
+      </div>
+    `).join('');
+
+    view.innerHTML = `
+      <div class="glass-card" style="margin-bottom: 16px; border-left: 4px solid #38bdf8;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+          <span class="tag ${day.badgeClass}" style="font-weight:700;">${day.icon} ${day.date} (${day.day}) • ${day.type}</span>
+          <span style="font-size:0.78rem; color:var(--text-muted);">Dia ${idx + 1} de ${DAILY_ITINERARY.length}</span>
+        </div>
+        <h3 style="font-size: 1.25rem; font-weight: 800; color: #fff; margin: 8px 0 4px 0;">${day.title}</h3>
+        <div style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.45;">${day.summary}</div>
+        ${parkBtnHtml}
+      </div>
+
+      ${stepsHtml}
+
+      <div style="display:flex; justify-content:space-between; gap:10px; margin-top: 18px; margin-bottom: 24px;">
+        <button class="map-nav-btn" onclick="renderDailyGuide(${idx - 1})" ${idx === 0 ? 'style="opacity:0.4;pointer-events:none;"' : ''}>⬅️ Dia Anterior</button>
+        <button class="map-nav-btn" onclick="renderDailyGuide(${idx + 1})" ${idx === DAILY_ITINERARY.length - 1 ? 'style="opacity:0.4;pointer-events:none;"' : ''}>Próximo Dia ➡️</button>
+      </div>
+    `;
+  }
+
+  renderDailyGuide(0);
   initAllFocusedMaps();
 
 </script>

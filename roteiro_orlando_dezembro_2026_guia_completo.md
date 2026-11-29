@@ -848,15 +848,15 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 Abaixo está o quadro executivo consolidado com o saldo real do Chase, o valor do carro quitado, os valores pagos, compromissados e o montante livre para gastar em Dólares (USD) e Reais (R$):
 
 ### 💵 Quadro Executivo de Orçamento & Liquidez (Reconciliação Exata):
-* **🏦 Saldo Real Atual em Conta Corrente Chase EUA:** **US$ 13.624,27** *(Dólar puro líquido após todos os débitos efetuados)*
+* **🏦 Saldo Real Atual em Conta Corrente Chase EUA:** **US$ 13.319,34** *(Dólar puro líquido após todos os débitos efetuados)*
 * **💳 Total Quitado no Cartão de Crédito Brasileiro:** **US$ 1.260,90** *(~R$ 6.884)*  
   *(Composição: SUV Chevrolet Traverse 7L Avis via Rentcars US$ 1.116,23 + Carrinho BOB Duallie Lin Rentals via Parcelow R$ 817,43 / US$ 144,67)*
 * **🎟️ Ingressos 8 Parques Quitados no Chase (Débito 0% IOF):** **US$ 4.675,40** *(Undercover Tourist #248579-110526 pago diretamente em dólar no Chase)*
 * **🔒 Total Compromissado Restante a Pagar pelo Chase:** **US$ 5.619,07** *(~R$ 30.680)*  
   *(Hospedagem Hilton Homewood Suites US$ 2.914,07 no check-out + Alimentação/Jantares US$ 2.455,00 + Combustível/SunPass US$ 250,00)*  
   *(Obs: Seguro Saúde IMG PATAP87074813 US$ 329,62 e Kit Segurança Amazon US$ 111,97 também já foram quitados no Chase)*
-* **🛍️ Saldo Líquido 100% Livre para Compras no Chase:** **US$ 8.005,20** *(~R$ 43.708)*  
-  *(Média real disponível de **~US$ 421,32 por dia** livre para outlets, eletrônicos Apple, farmácias, brinquedos e lazer familiar sem comprometer nada do básico)*
+* **🛍️ Saldo Líquido 100% Livre para Compras no Chase:** **US$ 7.700,27** *(~R$ 43.708)*  
+  *(Média real disponível de **~US$ 405,27 por dia** livre para outlets, eletrônicos Apple, farmácias, brinquedos e lazer familiar sem comprometer nada do básico)*
 
 --- | :---: | :---: | :---: | :--- |
 | ✈️ **Passagens Aéreas (4 Pessoas)** | **EMITIDAS** | **US$ 0 (Milhas)** | **R$ 0 (Milhas)** | 100% emitidas com milhas (United na ida via Washington / Delta na volta via Atlanta). Taxas de embarque no cartão Santander Black. |

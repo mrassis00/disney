@@ -1,15 +1,17 @@
 # CHECKPOINT DE RETOMADA - ROTEIRO ORLANDO 2026
-**Última Atualização:** 28/11/2026 19:10 (Horário Local)
+**Última Atualização:** 28/11/2026 23:45 (Horário Local)
 
 ## 1. Status Imediato (O que está PRONTO)
+- [x] **Nova Aba "Roteiro Sugerido Dia a Dia" (`tab-diario`):** Botão na Home com seletor de todos os 20 dias (`12/12` a `31/12`), passo a passo com horários, GPS e atalhos para os mapas!
 - [x] **Ingressos Disney (4 Parques):** 100% VINCULADOS no My Disney Experience para Marcelo, Thalita, Miguel (`1,32 m`) e Isabela (`1,19 m`) — válidos de 16/12 a 22/12/2026.
 - [x] **Mapas Focados & Auditoria Completa dos 8 Parques + Disney Springs:** Bolinhas leves, fluxos sem ziguezague, alturas atualizadas (`Miguel 1,32 m` / `Isabela 1,19 m`), regra de atrações pesadas apenas Marcelo (Single Rider grátis, sem Single Pass pago), e mapa oficial em PDF + interativo do Disney Springs (`20/12` e `30/12`) publicados!
 - [x] **Carrinho BOB Duallie (#6638):** Confirmado e Quitado via Parcelow (R$ 817,43 / US$ 144,67). Entrega no Bell Stand em 12/12 (10h-20h) e devolução em 31/12 às 07h.
 - [x] **Carro SUV Médio (Avis):** Confirmado e Quitado no Cartão BR (R$ 6.300 / US$ 1.116,23).
 - [x] **Ingressos dos 8 Parques (Undercover Tourist):** Quitado no Chase EUA (US$ 4.675,40).
 - [x] **Seguro Viagem GTA / Coris:** Quitado no Chase EUA (US$ 329,62). Apólice PATAP87074813 ativa (US$ 500.000/pessoa).
-- [x] **Amazon Prime:** Entregue na Flórida (US$ 238,69 quitados).
-- [x] **Financeiro Consolidado:** Saldo Chase líquido de **US$ 13.624,27** (restam **US$ 8.005,20 livres** pós-hotel e sobrevivência).
+- [x] **Amazon Prime (Kit Segurança):** Entregue na Flórida (US$ 238,69 quitados • #111-1854572-9427412).
+- [x] **Amazon Prime (Energia & Voo):** 2x Anker Zolo 20.000mAh (`B0CZ9JKK2Z`) comprados em 28/11 (**US$ 99,76** • Pedido `#111-2662219-5722633` • entrega terça p/ Edina — **levar 1 em cada mochila de mão na cabine, FAA/ANAC**) + 2x Fones JBL Junior 320 (`#111-6112381-6444256` e `#111-3650791-0933062`).
+- [x] **Financeiro Consolidado:** Saldo Chase líquido de **US$ 13.319,34** (restam **US$ 7.700,27 livres** pós-hotel e sobrevivência).
 
 ## 2. O que NÃO ESTÁ PRONTO (Pendências a Fazer com Calma)
 - [ ] **Universal Orlando App:** Adicionar os 4 ingressos na Wallet do app oficial *The Official Universal Orlando Resort App*.
