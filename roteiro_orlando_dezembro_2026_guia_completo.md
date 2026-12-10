@@ -723,7 +723,7 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 * **12/12 (Sáb) — 🚀 Conexão Washington (NASA + Sala VIP) ➔ TPA ➔ Hotel:**
   * `06h30`: Pouso em **Washington (IAD)**, imigração com a pasta impressa e re-despacho das malas na United.
   * `09h45–13h30`: **Museu da NASA (Udvar-Hazy Center)** de Uber (10 min, entrada grátis, abre 10h) + almoço no Shake Shack interno.
-  * `14h53–17h20`: **Sala VIP em IAD** (Turkish Airlines / Lufthansa Lounge no Concourse B — regra de 3h antes do voo; 4 acessos via cartões).
+  * `14h53–17h20`: **Sala VIP em IAD** (Turkish Airlines Lounge no Concourse B ou United Club C/D — United Premier Gold dá Marcelo + 1 grátis + 2 acessos Santander).
   * `17h53–20h30`: Voo **United UA 1140** até **Tampa (TPA)** ➔ retirada do SUV Chevrolet Traverse na **Avis** (`X4X9T9M`).
   * `21h30–22h45`: Deslocamento pela I-4 East (sem pedágio) até o **Homewood Suites by Hilton I-Drive** (`8745 International Dr`), check-in + retirar carrinho **BOB Duplo (#6638)**.
 * **13/12 (Dom) — 🎂 Aniversário do Marcelo & Compras Base:**
@@ -789,7 +789,7 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 * **31/12 (Qui) — ✈️ Check-out, The Club MCO & Conexão Atlanta:**
   * `07h00`: Deixar o carrinho **BOB Duplo** no Bell Stand/recepção (regra Lin Rentals).
   * `11h00`: Check-out ➔ conferência de malas (máx. 23 kg na Delta) ➔ `15h30` Devolver SUV na **Avis (MCO)** ➔ despacho Sky Priority.
-  * `16h15–18h05`: **Sala VIP The Club MCO (Terminal B)** com 4 acessos de cartão (Delta Gold Medallion em Main Cabin não inclui Sky Club).
+  * `16h15–18h05`: **Sala VIP The Club MCO (Terminal B)** com Santander Mastercard Black (LoungeKey) ou Visa Infinite (VAC) — Delta Gold Medallion em Main Cabin não inclui Sky Club.
   * `18h45–20h30`: Voo Delta `DL 1742` (MCO ➔ ATL).
   * `20h30–22h05`: **Conexão em Atlanta (1h35m):** Plane Train até Concourse F (Internacional); parada expressa opcional no *The Club ATL* somente se chegar no horário e sem fila (embarque ~21h15). Voo `DL 0269` às `22h05` rumo ao Brasil!
 
