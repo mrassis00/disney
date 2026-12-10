@@ -11,7 +11,7 @@
 - [x] **Seguro Viagem GTA / Coris:** Quitado no Chase EUA (US$ 329,62). Apólice PATAP87074813 ativa (US$ 500.000/pessoa).
 - [x] **Amazon Prime (Kit Segurança):** Entregue na Flórida (US$ 238,69 quitados • #111-1854572-9427412).
 - [x] **Amazon Prime (Energia & Voo):** 2x Anker Zolo 20.000mAh (`B0CZ9JKK2Z`) comprados em 28/11 (**US$ 99,76** • Pedido `#111-2662219-5722633` • entrega terça p/ Edina — **levar 1 em cada mochila de mão na cabine, FAA/ANAC**) + 2x Fones JBL Junior 320 (`#111-6112381-6444256` e `#111-3650791-0933062`).
-- [x] **Financeiro Consolidado:** Saldo Chase líquido de **US$ 13.319,34** (restam **US$ 7.700,27 livres** pós-hotel e sobrevivência).
+- [x] **Financeiro Consolidado:** Saldo Chase líquido de **US$ 13.230,69** + **US$ 105,00 em espécie** (Total **US$ 13.335,69** | restam **US$ 7.716,62 livres** pós-hotel e sobrevivência).
 
 ## 2. O que NÃO ESTÁ PRONTO (Pendências a Fazer com Calma)
 - [ ] **Universal Orlando App:** Adicionar os 4 ingressos na Wallet do app oficial *The Official Universal Orlando Resort App*.
@@ -25,7 +25,7 @@
 - **11/12 (Sex):** 16h00 Caçapava (Equinox) ➔ GRU T3 ➔ Visa Infinite Lounge ➔ Voo UA 860 (22h25).
 - **12/12 (Sáb):** Pouso TPA 20h30 ➔ SUV Avis ➔ Homewood Suites I-Drive + BOB Duallie.
 - **13/12 (Dom):** 07h00 LL MK • Piscina + Walmart Turkey Lake + Hard Rock Cafe (19h).
-- **14/12 (Seg) [08h15–21h00]:** Universal Studios (Minions, Transformers, Gabby+Shrek, Animal Actors, E.T., Gringotts 4x, Trem) + Islands (Três Vassouras, Hagrid's Marcelo, Hippogriff, Blue, VelociCoaster Marcelo, Seuss, Spider-Man, Hulk Marcelo).
+- **14/12 (Seg) [08h15–21h00]:** Universal Studios (Minions, Transformers, Gabby+Shrek, DreamWorks Imagination Celebration, E.T., Gringotts 4x, Trem) + Islands (Três Vassouras, Hagrid's Marcelo, Hippogriff, Blue, VelociCoaster Marcelo, Seuss, Spider-Man, Hulk Marcelo).
 - **15/12 (Ter):** Piscina + Lake Eola (pedalinho 15h) + Frontyard Holiday Festival Dr. Phillips Center (grátis 17h30–20h30).
 - **16/12 (Qua) [08h15–20h45]:** Magic Kingdom (Peter Pan, Sete Anões, Princesas, Bela, PhilharMagic, Columbia Harbour, Big Thunder 4x, Pirates 4x, Parada 15h, Dumbo, Buzz, PeopleMover, TRON Marcelo, Happily Ever After 20h).
 - **17/12 (Qui) [08h30–19h30]:** Epic Universe (Nintendo World 4x, Toadstool, Untrainable Dragon, Wing Gliders 4x, Ministério 4x, Constellation Carousel, Stardust Marcelo).

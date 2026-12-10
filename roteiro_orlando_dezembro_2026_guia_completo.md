@@ -319,7 +319,7 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 
 ### 🎡 PARQUE 1: Universal Studios Florida + Islands of Adventure (Segunda, 14/12 — CIRCUITO 2 EM 1)
 * **🎭 Shows & Espetáculos Imperdíveis:**
-  - **Animal Actors on Location! (Studios - 10h45):** Show ao vivo na sombra com cães, gatos, aves e porquinhos treinados. Super fofo para Isabela e Miguel!
+  - **DreamWorks Imagination Celebration (Studios - 10h45):** Show musical ao vivo no ar-condicionado com Shrek, Kung Fu Panda e Trolls (substitui o Animal Actors, encerrado definitivamente em nov/2026).
   - **Meet Gabby (A Casa Mágica da Gabby - Studios 10h05):** Encontro na DreamWorks Land para fotos e abraços com a Gabby em carne e osso.
   - **Raptor Encounter (Islands - Jurassic Park):** De 20 em 20 min, encontro interativo com a velociraptor Blue animatrônica (destaque Miguel!).
   - **Triwizard Spirit Rally & Frog Choir (Islands - Hogsmeade):** Shows temáticos de rua com danças de Beauxbatons e coral com sapos mágicos.
@@ -351,7 +351,7 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
      * 10h05: 🐱 **A Casa Mágica da Gabby (Meet Gabby):** Encontro presencial com a Gabby, abraços, fotos e lojinha temática!
      * 10h25: Montanha-russa infantil **Trolls Trollercoaster** (suave, colorida e ideal para perder o medo).
   5. **10h40 - 11h20 (Universal Studios — Bichinhos & Voo do E.T.):**
-     * 10h45: 🐾 **Animal Actors on Location!:** Show ao vivo sentado na sombra com cães, gatos e aves treinadas de cinema (momento super fofo e relaxante).
+     * 10h45: 🎭 **DreamWorks Imagination Celebration:** Show musical ao vivo sentado no ar-condicionado com Shrek, Trolls e Kung Fu Panda (na DreamWorks Land, ao lado da Gabby).
      * 11h05: 🚲 **E.T. Adventure:** Voo suave de bicicleta sobre as estrelas e floresta aromática (o E.T. fala o nome das crianças no final!).
   6. **11h25 - 12h10 (Universal Studios — Beco Diagonal / Harry Potter):**
      * 11h30: Entrada pelo muro de tijolos no **Diagon Alley**. Ver o dragão gigante em cima de Gringotts soltando **fogo de verdade**.
@@ -395,7 +395,7 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
   * 🟢 **Buzz Lightyear’s Space Ranger Spin (REFORMULADO):** 100% reaberto com pistolas a laser móveis sem fio, monitores digitais individuais e novo animatrônico do Buddy.
   * 🟢 **Big Thunder Mountain (NOVA PISTA):** 100% reaberta com trilhos novos, macios e sem solavancos bruscos.
   * 🟢 **Disney Starlight Parade:** Nova parada noturna iluminada de LED em operação plena.
-  * 🟢 **TRON & Tiana:** Sem fila virtual de madrugada! Fila standby regular aberta + Lightning Lane.
+  * 🟢 **TRON:** Sem fila virtual de madrugada (standby + Single Pass). ⚠️ *Atenção:* **Tiana’s Bayou Adventure** está em manutenção até 18/12 (fechada no nosso dia 16/12).
   * 🔴 **Tom Sawyer Island & Rivers of America:** Área fechada para as obras monumentais de expansão de *Cars / Piston Peak*.
 * **Mapa Mestre Operacional GPS:**
 ![Mapa Mestre Operacional GPS - Magic Kingdom (Circuito Anti-Ziguezague)](maps/magic_kingdom_master_map.jpg)
@@ -732,7 +732,7 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
   * `11h00–13h30`: Compras base no **Walmart Turkey Lake** (`8990 Turkey Lake Rd`) + **Dollar Tree** (água, frutas, snacks, capas de chuva, lembrancinhas).
   * `19h00–21h30`: **Jantar de Aniversário no Hard Rock Cafe Orlando** (Universal CityWalk — estacionamento grátis após 18h).
 * **14/12 (Seg) — 🎡 PARQUE 1: Universal Studios + Islands of Adventure (2-em-1) (`08h15–21h00`):**
-  * **Manhã (Universal Studios):** *Minion Mayhem* (`102 cm` — os 4 ✅), *Transformers 3D* (`102 cm` — os 4 ✅), *DreamWorks Land* (Gabby + Trolls + fotos Shrek/Burro), *Animal Actors*, *E.T. Adventure*, **Beco Diagonal: *Escape from Gringotts*** (`107 cm` — **os 4 ✅**, sem parada Butterbeer; *Mummy* opcional só Marcelo Single Rider) e trem *Hogwarts Express*.
+  * **Manhã (Universal Studios):** *Minion Mayhem* (`102 cm` — os 4 ✅), *Transformers 3D* (`102 cm` — os 4 ✅), *DreamWorks Land* (Gabby + Trolls + fotos Shrek/Burro), *DreamWorks Imagination Celebration*, *E.T. Adventure*, **Beco Diagonal: *Escape from Gringotts*** (`107 cm` — **os 4 ✅**, sem parada Butterbeer; *Mummy* opcional só Marcelo Single Rider) e trem *Hogwarts Express*.
   * **Tarde (Islands):** Almoço no *Três Vassouras* + *Hagrid’s* (só Marcelo Single Rider), *Flight of the Hippogriff* (`92 cm` — os 4 ✅), *Raptor Encounter* (Blue) + *Discovery Center* + *VelociCoaster* (só Marcelo Single Rider), *Seuss Landing* (*Trolley*, *Carrossel*, *One Fish*, *Cat in the Hat*), *Spider-Man 3D* (`102 cm` — os 4 ✅) e *Hulk* (só Marcelo Single Rider). Jantar no *Toothsome Chocolate Emporium*.
 * **15/12 (Ter) — 🎄 DESCANSO 1: Lake Eola + Natal Gratuito no Dr. Phillips Center:**
   * `09h00–13h30`: Acordar sem despertador, café do hotel e piscina.
@@ -858,14 +858,14 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 Abaixo está o quadro executivo consolidado com o saldo real do Chase, o valor do carro quitado, os valores pagos, compromissados e o montante livre para gastar em Dólares (USD) e Reais (R$):
 
 ### 💵 Quadro Executivo de Orçamento & Liquidez (Reconciliação Exata):
-* **🏦 Saldo Real Atual em Conta Corrente Chase EUA:** **US$ 13.319,34** *(Dólar puro líquido após todos os débitos efetuados)*
+* **🏦 Saldo Real Atual em Conta Corrente Chase EUA:** **US$ 13.230,69** + **US$ 105,00 em espécie** *(Total disponível: US$ 13.335,69 | Saldo livre pós-hotel/alimentação/gasolina: US$ 7.716,62)*
 * **💳 Total Quitado no Cartão de Crédito Brasileiro:** **US$ 1.260,90** *(~R$ 6.884)*  
   *(Composição: SUV Chevrolet Traverse 7L Avis via Rentcars US$ 1.116,23 + Carrinho BOB Duallie Lin Rentals via Parcelow R$ 817,43 / US$ 144,67)*
 * **🎟️ Ingressos 8 Parques Quitados no Chase (Débito 0% IOF):** **US$ 4.675,40** *(Undercover Tourist #248579-110526 pago diretamente em dólar no Chase)*
 * **🔒 Total Compromissado Restante a Pagar pelo Chase:** **US$ 5.619,07** *(~R$ 30.680)*  
   *(Hospedagem Hilton Homewood Suites US$ 2.914,07 no check-out + Alimentação/Jantares US$ 2.455,00 + Combustível/SunPass US$ 250,00)*  
   *(Obs: Seguro Saúde IMG PATAP87074813 US$ 329,62 e Kit Segurança Amazon US$ 111,97 também já foram quitados no Chase)*
-* **🛍️ Saldo Líquido 100% Livre para Compras no Chase:** **US$ 7.700,27** *(~R$ 43.708)*  
+* **🛍️ Saldo Líquido 100% Livre para Compras no Chase:** **US$ 7.716,62** *(~R$ 43.708)*  
   *(Média real disponível de **~US$ 405,27 por dia** livre para outlets, eletrônicos Apple, farmácias, brinquedos e lazer familiar sem comprometer nada do básico)*
 
 --- | :---: | :---: | :---: | :--- |
