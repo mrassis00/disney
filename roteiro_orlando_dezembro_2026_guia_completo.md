@@ -716,9 +716,9 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 ### 📅 Cronograma Detalhado dos 21 Dias (Parques + Dias Livres com Horários)
 
 * **11/12 (Sex) — 🚗 Saída Caçapava ➔ GRU T3 ➔ Visa Infinite Lounge ➔ UA 860:**
-  * `16h00`: Saída da **Rua Aspen, 759 (Caçapava-SP)** na Equinox 2019 (cunhado dirigindo). Porta-malas: 4 malas grandes (com 4 pequenas dentro) + booster Miguel. Cabine: 4 mochilas + **CPAP do Marcelo** (isento de limite).
-  * `18h15–19h15`: Chegada em **GRU Terminal 3**, despacho prioritário **United Premier Access**, Raio-X e Imigração.
-  * `19h30–21h20`: Jantar quente e área kids no **Visa Infinite Lounge (Mezanino T3)** — Isabela (5 anos) entra grátis; consome 3 acessos Visa.
+  * `16h30`: Saída da **Rua Aspen, 759 (Caçapava-SP)** na Equinox 2019 (**Tio Carlos** dirigindo). Porta-malas: 4 malas grandes (com 4 pequenas dentro) + booster Miguel. Cabine: 4 mochilas + **CPAP do Marcelo** (isento de limite).
+  * `18h45–19h35`: Chegada em **GRU Terminal 3**, despacho prioritário **United Premier Access**, Raio-X e Imigração.
+  * `19h45–21h20`: Jantar quente e área kids no **Visa Infinite Lounge (Mezanino T3)** — Isabela (5 anos) entra grátis; consome 3 acessos Visa.
   * `22h25`: Embarque e decolagem no voo **United UA 860** rumo a Washington Dulles (`IAD`).
 * **12/12 (Sáb) — 🚀 Conexão Washington (NASA + Sala VIP) ➔ TPA ➔ Hotel:**
   * `06h30`: Pouso em **Washington (IAD)**, imigração com a pasta impressa e re-despacho das malas na United.

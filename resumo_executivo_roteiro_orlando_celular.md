@@ -82,7 +82,7 @@
 
 | Data | Dia | Lotação | Estrelas & Sucesso | Tipo de Dia & O Que Vamos Fazer | Onde Comer |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| **11/12** | Sex | 🟢 Embarque | ⭐⭐⭐⭐⭐ **99,5%** | 🚗 **Saída Brasil:** 16h00 Caçapava (Equinox c/ cunhado) ➔ GRU T3 (18h15) ➔ Premier Access ➔ **Visa Infinite Lounge** (Isabela grátis!) ➔ Voo **UA 860** (22h25) | **Visa Infinite Lounge (GRU T3)** |
+| **11/12** | Sex | 🟢 Embarque | ⭐⭐⭐⭐⭐ **99,5%** | 🚗 **Saída Brasil:** 16h30 Caçapava (Equinox c/ Tio Carlos) ➔ GRU T3 (18h45) ➔ Premier Access ➔ **Visa Infinite Lounge** (Isabela grátis!) ➔ Voo **UA 860** (22h25) | **Visa Infinite Lounge (GRU T3)** |
 | **12/12** | Sáb | 🟢 Livre | ⭐⭐⭐⭐⭐ **98,0%** | 🚀 **Conexão + Chegada:** IAD (06h30) ➔ Museu da NASA (10h–13h30) ➔ **Sala VIP IAD** (14h53–17h20) ➔ Voo **UA 1140** (17h53) ➔ Pouso TPA (20h30) ➔ SUV AVIS ➔ Hotel | Shake Shack (IAD) / Sala VIP |
 | **13/12** | Dom | 🟢 Livre | ⭐⭐⭐⭐⭐ **99,5%** | 🎂 **Festa & Descanso:** Receber carrinho duplo Lin Rentals + Publix/Walmart + Piscina + **Aniversário Marcelo (19h)** | **Hard Rock Cafe Orlando** |
 | **14/12** | Seg | 🟢 **4/10** | ⭐⭐⭐⭐⭐ **🟢 98,4%** | 🎢 **PARQUE 1 — Universal Studios + Islands (2-em-1):** 08h15 às 21h00. A Casa Mágica da Gabby, DreamWorks Imagination Celebration, Minions, Raptor Encounter (Blue animatrônica!), VelociCoaster (Marcelo Single), Seuss Landing e Spider-Man 3D! | **Three Broomsticks** / Toothsome |

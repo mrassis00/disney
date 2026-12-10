@@ -2,7 +2,7 @@
 **Última Atualização:** 10/12/2026 20:30 (Horário Local) • **Status Geral: 99,9% PRONTO PARA EMBARQUE!**
 
 ## 1. Status Imediato (Tudo que está 100% PRONTO)
-- [x] **Web App PWA Offline (`v28`) & Aba "Roteiro Sugerido Dia a Dia" (`tab-diario`):** Todos os **21 dias (`11/12` a `31/12`)** com horários, GPS, shows, paradas e mapas focados dos 8 parques + Disney Springs (atualizado com `DreamWorks Imagination Celebration` no lugar do *Animal Actors*, encerrado em nov/2026).
+- [x] **Web App PWA Offline (`v29`) & Aba "Roteiro Sugerido Dia a Dia" (`tab-diario`):** Todos os **21 dias (`11/12` a `31/12`)** com horários, GPS, shows, paradas e mapas focados dos 8 parques + Disney Springs (atualizado com `DreamWorks Imagination Celebration` no lugar do *Animal Actors*, encerrado em nov/2026).
 - [x] **Voos & Bagagens Confirmados (Gold nas 2 cias):**
   - **Ida — United (`L8F2GY`, `11/12` às `22h25`):** `Premier Gold` ➔ até **3 malas de 32 kg/pessoa** grátis + Premier Access + Sala VIP Star Alliance Gold (Marcelo + 1).
   - **Volta — Delta (`GRJE7K`, `31/12` às `18h45`, `MCO ➔ ATL ➔ GRU`):** `Gold Medallion / Sky Priority` ➔ **2 malas despachadas grátis de 23 kg/pessoa (8 malas / 184 kg total)** + **1 carry-on + 1 item pessoal por pessoa** + **CPAP (cabine, isento)** + **Booster do Miguel (grátis)**.
@@ -27,13 +27,13 @@
 
 ## 2. Os 0,1% Restantes (Hoje à Noite + Em Campo)
 - [ ] **Hoje (`10/12`) às `22h25`:** Fazer **Check-in Online da United (`UA 860` — `L8F2GY`)** e salvar os 4 cartões de embarque na **Apple Wallet**.
-- [ ] **Hoje (`10/12`):** Subir a pasta `viajar/` no **Google Drive privado**, atualizar o Web App (`v28`) nos 2 iPhones e confirmar chegada do **cunhado às `15h45`** amanhã (`11/12`, Rua Aspen 759).
+- [ ] **Hoje (`10/12`):** Subir a pasta `viajar/` no **Google Drive privado**, atualizar o Web App (`v29`) nos 2 iPhones e confirmar chegada do **Tio Carlos às `16h15`** amanhã (`11/12`, Rua Aspen 759 — saída `16h30`).
 - [ ] **Atenção Clima (Frente Fria `15/12` a `18/12`):** Mínimas de **`7°C` a `10°C`** em Orlando (especialmente Magic Kingdom `16/12` à noite) — garantir casacos quentes/moletons nas malas + capas de chuva para `13–14/12`.
 - [ ] **Em Campo — `13/12` às `07h00`:** Agendar **Lightning Lane Multi Pass** do Magic Kingdom (`16/12`) no *My Disney Experience*.
 - [ ] **Em Campo — `30/12`:** Preencher *Requisitos de Viagem* na Delta (`GRJE7K`) se não fizer hoje, pesar malas (máx. **23 kg**) e deixar **BOB Duallie no Bell Stand às `07h00` de `31/12`**.
 
 ## 3. Resumo dos 21 Dias (11 a 31/12/2026)
-- **11/12 (Sex):** 16h00 Caçapava (Equinox) ➔ GRU T3 ➔ Visa Infinite Lounge ➔ Voo UA 860 (22h25).
+- **11/12 (Sex):** 16h30 Caçapava (Equinox c/ Tio Carlos) ➔ GRU T3 ➔ Visa Infinite Lounge ➔ Voo UA 860 (22h25).
 - **12/12 (Sáb):** Pouso IAD (06h30) ➔ Museu NASA (10h–13h30) ➔ Turkish Lounge (14h53) ➔ UA 1140 (17h53) ➔ Pouso TPA (20h30) ➔ SUV Avis ➔ Homewood Suites + BOB Duallie.
 - **13/12 (Dom):** 07h00 LL MK • Piscina + Walmart Turkey Lake + Hard Rock Cafe (19h).
 - **14/12 (Seg) [08h15–21h00]:** Universal Studios (Minions, Transformers, Gabby+Shrek, DreamWorks Imagination Celebration, E.T., Gringotts 4x, Trem) + Islands (Três Vassouras, Hagrid's Marcelo, Hippogriff, Blue, VelociCoaster Marcelo, Seuss, Spider-Man, Hulk Marcelo).
