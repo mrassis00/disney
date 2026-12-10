@@ -2,7 +2,7 @@
 **Última Atualização:** 28/11/2026 23:45 (Horário Local)
 
 ## 1. Status Imediato (O que está PRONTO)
-- [x] **Nova Aba "Roteiro Sugerido Dia a Dia" (`tab-diario`):** Botão na Home com seletor de todos os 20 dias (`12/12` a `31/12`), passo a passo com horários, GPS e atalhos para os mapas!
+- [x] **Nova Aba "Roteiro Sugerido Dia a Dia" (`tab-diario`):** Botão na Home com seletor de todos os 21 dias (`11/12` a `31/12`), passo a passo com horários, GPS e atalhos para os mapas!
 - [x] **Ingressos Disney (4 Parques):** 100% VINCULADOS no My Disney Experience para Marcelo, Thalita, Miguel (`1,32 m`) e Isabela (`1,19 m`) — válidos de 16/12 a 22/12/2026.
 - [x] **Mapas Focados & Auditoria Completa dos 8 Parques + Disney Springs:** Bolinhas leves, fluxos sem ziguezague, alturas atualizadas (`Miguel 1,32 m` / `Isabela 1,19 m`), regra de atrações pesadas apenas Marcelo (Single Rider grátis, sem Single Pass pago), e mapa oficial em PDF + interativo do Disney Springs (`20/12` e `30/12`) publicados!
 - [x] **Carrinho BOB Duallie (#6638):** Confirmado e Quitado via Parcelow (R$ 817,43 / US$ 144,67). Entrega no Bell Stand em 12/12 (10h-20h) e devolução em 31/12 às 07h.
@@ -21,7 +21,8 @@
 - [ ] **13/12/2026 às 07h00:** Agendar Lightning Lane Multi Pass do Magic Kingdom (16/12).
 - [ ] **Despacho do Booster:** Separar o assento de elevação do Miguel para despacho gratuito no voo.
 
-## 3. Resumo dos 20 Dias (12 a 31/12/2026)
+## 3. Resumo dos 21 Dias (11 a 31/12/2026)
+- **11/12 (Sex):** 16h00 Caçapava (Equinox) ➔ GRU T3 ➔ Visa Infinite Lounge ➔ Voo UA 860 (22h25).
 - **12/12 (Sáb):** Pouso TPA 20h30 ➔ SUV Avis ➔ Homewood Suites I-Drive + BOB Duallie.
 - **13/12 (Dom):** 07h00 LL MK • Piscina + Walmart Turkey Lake + Hard Rock Cafe (19h).
 - **14/12 (Seg) [08h15–21h00]:** Universal Studios (Minions, Transformers, Gabby+Shrek, Animal Actors, E.T., Gringotts 4x, Trem) + Islands (Três Vassouras, Hagrid's Marcelo, Hippogriff, Blue, VelociCoaster Marcelo, Seuss, Spider-Man, Hulk Marcelo).
@@ -41,4 +42,4 @@
 - **28/12 (Seg):** Flexível: Bate-volta Daytona Speedway (NASCAR + Pier) OU Piscina.
 - **29/12 (Ter) [07h45–18h30]:** Busch Gardens Circular (Trem Nairobi + Animal Care, Wild Oasis + Phoenix Rising 4x, Zambia + SheiKra Marcelo, Vila Sésamo + Cangurus, Cobra's Curse 4x + Iron Gwazi Marcelo).
 - **30/12 (Qua):** Disney Springs Dia 2 (10h30 Lime Garage, Christmas Tree Stroll, World of Disney, LEGO, T-REX / Polite Pig, Ghirardelli) + Malas.
-- **31/12 (Qui):** 07h BOB Duallie no Bell Stand ➔ Check-out ➔ AVIS MCO 15h30 ➔ Voo DL 1742 (18h45).
+- **31/12 (Qui):** 07h BOB Duallie no Bell Stand ➔ Check-out ➔ AVIS MCO 15h30 ➔ The Club MCO ➔ DL 1742 (18h45) ➔ Conexão ATL (20h30-22h05, Concourse F) ➔ DL 0269.

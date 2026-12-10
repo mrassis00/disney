@@ -713,12 +713,19 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 * **📏 Perfil Atualizado da Família:** **Marcelo** (44a) • **Thalita** (41a) • **Miguel** (7a, **1,32 m / 52"**) • **Isabela** (5a, **1,19 m / ~47"**).
 * **⚖️ Regra de Ouro:** Atrações mais pesadas/radicais ficam **apenas para o Papai Marcelo via *Single Rider* gratuito** (evitando filas pagas de *Single Pass* à parte).
 
-### 📅 Cronograma Detalhado dos 20 Dias (Parques + Dias Livres com Horários)
+### 📅 Cronograma Detalhado dos 21 Dias (Parques + Dias Livres com Horários)
 
-* **12/12 (Sáb) — ✈️ Chegada, SUV & Carrinho:**
-  * `20h30`: Pouso em **Tampa (TPA)** ➔ retirada do SUV Chevrolet Traverse na **Avis** (`X4X9T9M`).
-  * `21h30–22h45`: Deslocamento até o **Homewood Suites by Hilton I-Drive** (`8745 International Dr` • estacionamento grátis).
-  * `22h45`: Check-in + retirar o carrinho **BOB Duplo (Lin Rentals #6638)** no Bell Stand/recepção.
+* **11/12 (Sex) — 🚗 Saída Caçapava ➔ GRU T3 ➔ Visa Infinite Lounge ➔ UA 860:**
+  * `16h00`: Saída da **Rua Aspen, 759 (Caçapava-SP)** na Equinox 2019 (cunhado dirigindo). Porta-malas: 4 malas grandes (com 4 pequenas dentro) + booster Miguel. Cabine: 4 mochilas + **CPAP do Marcelo** (isento de limite).
+  * `18h15–19h15`: Chegada em **GRU Terminal 3**, despacho prioritário **United Premier Access**, Raio-X e Imigração.
+  * `19h30–21h20`: Jantar quente e área kids no **Visa Infinite Lounge (Mezanino T3)** — Isabela (5 anos) entra grátis; consome 3 acessos Visa.
+  * `22h25`: Embarque e decolagem no voo **United UA 860** rumo a Washington Dulles (`IAD`).
+* **12/12 (Sáb) — 🚀 Conexão Washington (NASA + Sala VIP) ➔ TPA ➔ Hotel:**
+  * `06h30`: Pouso em **Washington (IAD)**, imigração com a pasta impressa e re-despacho das malas na United.
+  * `09h45–13h30`: **Museu da NASA (Udvar-Hazy Center)** de Uber (10 min, entrada grátis, abre 10h) + almoço no Shake Shack interno.
+  * `14h53–17h20`: **Sala VIP em IAD** (Turkish Airlines / Lufthansa Lounge no Concourse B — regra de 3h antes do voo; 4 acessos via cartões).
+  * `17h53–20h30`: Voo **United UA 1140** até **Tampa (TPA)** ➔ retirada do SUV Chevrolet Traverse na **Avis** (`X4X9T9M`).
+  * `21h30–22h45`: Deslocamento pela I-4 East (sem pedágio) até o **Homewood Suites by Hilton I-Drive** (`8745 International Dr`), check-in + retirar carrinho **BOB Duplo (#6638)**.
 * **13/12 (Dom) — 🎂 Aniversário do Marcelo & Compras Base:**
   * `07h00`: **Agendar Lightning Lane Multi Pass** do Magic Kingdom (16/12) no app *My Disney Experience*!
   * `08h30–10h30`: Café buffet do hotel + manhã na piscina aquecida.
@@ -779,9 +786,12 @@ Avaliando todo o cenário de dezembro (temperatura amena, crowd calendars e o pe
 * **30/12 (Qua) — 🛍️ DESCANSO 9: Disney Springs (Dia 2 — Marketplace & Natal) + Malas:**
   * `10h30–16h00`: **Disney Springs — Parte 2 (Lime Garage):** **Christmas Tree Stroll** (caça às árvores de Natal), *World of Disney*, *LEGO Store* (dragão na água), almoço no **T-REX Cafe** (ou **The Polite Pig** Brisket/IPA), *Ghirardelli* e *Days of Christmas*.
   * `16h30–21h00`: Arrumação e pesagem das malas (23 kg).
-* **31/12 (Qui) — ✈️ Check-out & Retorno:**
+* **31/12 (Qui) — ✈️ Check-out, The Club MCO & Conexão Atlanta:**
   * `07h00`: Deixar o carrinho **BOB Duplo** no Bell Stand/recepção (regra Lin Rentals).
-  * `11h00`: Check-out ➔ últimas compras/almoço ➔ `15h30` Devolver SUV na **Avis (MCO)** ➔ Voo Delta `DL 1742` às `18h45` rumo ao Brasil!
+  * `11h00`: Check-out ➔ conferência de malas (máx. 23 kg na Delta) ➔ `15h30` Devolver SUV na **Avis (MCO)** ➔ despacho Sky Priority.
+  * `16h15–18h05`: **Sala VIP The Club MCO (Terminal B)** com 4 acessos de cartão (Delta Gold Medallion em Main Cabin não inclui Sky Club).
+  * `18h45–20h30`: Voo Delta `DL 1742` (MCO ➔ ATL).
+  * `20h30–22h05`: **Conexão em Atlanta (1h35m):** Plane Train até Concourse F (Internacional); parada expressa opcional no *The Club ATL* somente se chegar no horário e sem fila (embarque ~21h15). Voo `DL 0269` às `22h05` rumo ao Brasil!
 
 
 

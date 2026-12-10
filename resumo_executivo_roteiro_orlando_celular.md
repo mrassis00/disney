@@ -78,11 +78,12 @@
 
 ---
 
-## 📅 Tabela Mestra dos 20 Dias — PLANO D+ OFICIAL (Ritmo Perfeito & Economia de US$ 361)
+## 📅 Tabela Mestra dos 21 Dias — PLANO D+ OFICIAL (Ritmo Perfeito & Economia de US$ 361)
 
 | Data | Dia | Lotação | Estrelas & Sucesso | Tipo de Dia & O Que Vamos Fazer | Onde Comer |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| **12/12** | Sáb | 🟢 Livre | ⭐⭐⭐⭐⭐ **98,0%** | ✈️ **Chegada:** Conexão Museu NASA (IAD) ➔ Pouso TPA (20h30) ➔ SUV AVIS (`X4X9T9M`) ➔ Homewood Suites I-Drive | Shake Shack (IAD) / Lanche |
+| **11/12** | Sex | 🟢 Embarque | ⭐⭐⭐⭐⭐ **99,5%** | 🚗 **Saída Brasil:** 16h00 Caçapava (Equinox c/ cunhado) ➔ GRU T3 (18h15) ➔ Premier Access ➔ **Visa Infinite Lounge** (Isabela grátis!) ➔ Voo **UA 860** (22h25) | **Visa Infinite Lounge (GRU T3)** |
+| **12/12** | Sáb | 🟢 Livre | ⭐⭐⭐⭐⭐ **98,0%** | 🚀 **Conexão + Chegada:** IAD (06h30) ➔ Museu da NASA (10h–13h30) ➔ **Sala VIP IAD** (14h53–17h20) ➔ Voo **UA 1140** (17h53) ➔ Pouso TPA (20h30) ➔ SUV AVIS ➔ Hotel | Shake Shack (IAD) / Sala VIP |
 | **13/12** | Dom | 🟢 Livre | ⭐⭐⭐⭐⭐ **99,5%** | 🎂 **Festa & Descanso:** Receber carrinho duplo Lin Rentals + Publix/Walmart + Piscina + **Aniversário Marcelo (19h)** | **Hard Rock Cafe Orlando** |
 | **14/12** | Seg | 🟢 **4/10** | ⭐⭐⭐⭐⭐ **🟢 98,4%** | 🎢 **PARQUE 1 — Universal Studios + Islands (2-em-1):** 08h15 às 21h00. A Casa Mágica da Gabby, Animal Actors, Minions, Raptor Encounter (Blue animatrônica!), VelociCoaster (Marcelo Single), Seuss Landing e Spider-Man 3D! | **Three Broomsticks** / Toothsome |
 | **15/12** | Ter | 🟢 Livre | ⭐⭐⭐⭐⭐ **99,5%** | 🎄 **Natal Gratuito:** Manhã relax + Tarde **Lake Eola** (pedalinho de cisne) + Noite **Frontyard Holiday Festival** no Dr. Phillips Center (neve, filmes e fogueiras grátis!) | Downtown / Festival |
@@ -101,7 +102,7 @@
 | **28/12** | Seg | 🔴 *Fuga!* | ⭐⭐⭐⭐⭐ **99,0%** | 🏁 **Flexível:** Bate-volta **Daytona International Speedway** (Tour NASCAR + Píer na praia) OU Piscina + Tour Casas de Gingerbread | **Daytona Pier** / Resorts |
 | **29/12** | Ter | 🟡 **7/10** | ⭐⭐⭐⭐⭐ **🟢 98,2%** | 🦒 **PARQUE 8 — Busch Gardens (Circular):** `07h45–18h30`. Trem Nairobi, Wild Oasis, Phoenix Rising (4x!), Zambia + SheiKra (Marcelo), Vila Sésamo, Cobra’s Curse (4x!) e Gwazi (Marcelo) | **Zambia Smokehouse** |
 | **30/12** | Qua | 🔴 *Fuga!* | ⭐⭐⭐⭐⭐ **99,5%** | 🛍️ **Disney Springs Dia 2 (Marketplace):** `10h30–16h00`. Lime Garage, Christmas Tree Stroll, World of Disney, LEGO, T-REX / Polite Pig, Ghirardelli + Arrumação das malas | **T-REX Cafe** / **Polite Pig** |
-| **31/12** | Qui | 🟢 Livre | ⭐⭐⭐⭐⭐ **99,0%** | ✈️ **Retorno:** Check-out às 12h ➔ Devolução do SUV na AVIS MCO às 15h30 ➔ Voo Delta DL 1742 às 18h45 rumo ao Brasil! | Aeroporto MCO / Sala VIP |
+| **31/12** | Qui | 🟢 Livre | ⭐⭐⭐⭐⭐ **99,0%** | ✈️ **Retorno:** 07h Carrinho ➔ Check-out ➔ AVIS MCO 15h30 ➔ **The Club MCO** ➔ **DL 1742** (18h45) ➔ Conexão **ATL** (20h30–22h05, Concourse F) ➔ **DL 0269**! | **The Club MCO** / ATL |
 
 ---
 
