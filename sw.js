@@ -1,4 +1,4 @@
-const CACHE_NAME = 'orlando-2026-v30';
+const CACHE_NAME = 'orlando-2026-v31';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
